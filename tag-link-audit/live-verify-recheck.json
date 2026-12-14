@@ -1,0 +1,1146 @@
+[
+  {
+    "id": 713,
+    "final_url": "https://www.grazitti.com/blog/ad-campaign-optimization-using-google-adwords-contextual-targeting-tool/",
+    "class": "INTERMITTENT",
+    "stale_samples": 1,
+    "samples": [
+      {
+        "status": 200,
+        "bytes": 305548,
+        "bad_links": 0,
+        "linkdest": 0,
+        "error": ""
+      },
+      {
+        "status": 200,
+        "bytes": 305764,
+        "bad_links": 2,
+        "linkdest": 0,
+        "error": ""
+      },
+      {
+        "status": 200,
+        "bytes": 305548,
+        "bad_links": 0,
+        "linkdest": 0,
+        "error": ""
+      }
+    ],
+    "bytes_variants": [
+      305548,
+      305764
+    ],
+    "max_bad_links": 2
+  },
+  {
+    "id": 748,
+    "final_url": "https://www.grazitti.com/blog/quality-assurance-five-crucial-activities-to-improve-the-software-testing-process/",
+    "class": "INTERMITTENT",
+    "stale_samples": 1,
+    "samples": [
+      {
+        "status": 200,
+        "bytes": 306032,
+        "bad_links": 1,
+        "linkdest": 0,
+        "error": ""
+      },
+      {
+        "status": 200,
+        "bytes": 305951,
+        "bad_links": 0,
+        "linkdest": 0,
+        "error": ""
+      },
+      {
+        "status": 200,
+        "bytes": 305951,
+        "bad_links": 0,
+        "linkdest": 0,
+        "error": ""
+      }
+    ],
+    "bytes_variants": [
+      305951,
+      306032
+    ],
+    "max_bad_links": 1
+  },
+  {
+    "id": 770,
+    "final_url": "https://www.grazitti.com/blog/how-to-build-new-seo-strategy-for-google-panda/",
+    "class": "STALE_ALL",
+    "stale_samples": 3,
+    "samples": [
+      {
+        "status": 200,
+        "bytes": 305010,
+        "bad_links": 1,
+        "linkdest": 0,
+        "error": ""
+      },
+      {
+        "status": 200,
+        "bytes": 305010,
+        "bad_links": 1,
+        "linkdest": 0,
+        "error": ""
+      },
+      {
+        "status": 200,
+        "bytes": 305010,
+        "bad_links": 1,
+        "linkdest": 0,
+        "error": ""
+      }
+    ],
+    "bytes_variants": [
+      305010
+    ],
+    "max_bad_links": 1
+  },
+  {
+    "id": 790,
+    "final_url": "https://www.grazitti.com/blog/first-impressions-of-google-with-respect-to-facebook/",
+    "class": "INTERMITTENT",
+    "stale_samples": 1,
+    "samples": [
+      {
+        "status": 200,
+        "bytes": 304284,
+        "bad_links": 0,
+        "linkdest": 0,
+        "error": ""
+      },
+      {
+        "status": 200,
+        "bytes": 304284,
+        "bad_links": 0,
+        "linkdest": 0,
+        "error": ""
+      },
+      {
+        "status": 200,
+        "bytes": 304370,
+        "bad_links": 1,
+        "linkdest": 0,
+        "error": ""
+      }
+    ],
+    "bytes_variants": [
+      304284,
+      304370
+    ],
+    "max_bad_links": 1
+  },
+  {
+    "id": 850,
+    "final_url": "https://www.grazitti.com/blog/mobile-application-testing-at-a-glance-part-1/",
+    "class": "CLEAN",
+    "stale_samples": 0,
+    "samples": [
+      {
+        "status": 200,
+        "bytes": 306173,
+        "bad_links": 0,
+        "linkdest": 0,
+        "error": ""
+      },
+      {
+        "status": 200,
+        "bytes": 306173,
+        "bad_links": 0,
+        "linkdest": 0,
+        "error": ""
+      },
+      {
+        "status": 200,
+        "bytes": 306173,
+        "bad_links": 0,
+        "linkdest": 0,
+        "error": ""
+      }
+    ],
+    "bytes_variants": [
+      306173
+    ],
+    "max_bad_links": 0
+  },
+  {
+    "id": 2638,
+    "final_url": "https://www.grazitti.com/blog/tips-for-b2b-companies/",
+    "class": "INTERMITTENT",
+    "stale_samples": 1,
+    "samples": [
+      {
+        "status": 200,
+        "bytes": 310791,
+        "bad_links": 6,
+        "linkdest": 0,
+        "error": ""
+      },
+      {
+        "status": 200,
+        "bytes": 310326,
+        "bad_links": 0,
+        "linkdest": 0,
+        "error": ""
+      },
+      {
+        "status": 200,
+        "bytes": 310326,
+        "bad_links": 0,
+        "linkdest": 0,
+        "error": ""
+      }
+    ],
+    "bytes_variants": [
+      310326,
+      310791
+    ],
+    "max_bad_links": 6
+  },
+  {
+    "id": 2670,
+    "final_url": "https://www.grazitti.com/blog/create-responsive-landing-pages-in-marketo/",
+    "class": "CLEAN",
+    "stale_samples": 0,
+    "samples": [
+      {
+        "status": 200,
+        "bytes": 305242,
+        "bad_links": 0,
+        "linkdest": 0,
+        "error": ""
+      },
+      {
+        "status": 200,
+        "bytes": 305242,
+        "bad_links": 0,
+        "linkdest": 0,
+        "error": ""
+      },
+      {
+        "status": 200,
+        "bytes": 305242,
+        "bad_links": 0,
+        "linkdest": 0,
+        "error": ""
+      }
+    ],
+    "bytes_variants": [
+      305242
+    ],
+    "max_bad_links": 0
+  },
+  {
+    "id": 2678,
+    "final_url": "https://www.grazitti.com/blog/building-responsive-design-emailers/",
+    "class": "INTERMITTENT",
+    "stale_samples": 1,
+    "samples": [
+      {
+        "status": 200,
+        "bytes": 308471,
+        "bad_links": 0,
+        "linkdest": 0,
+        "error": ""
+      },
+      {
+        "status": 200,
+        "bytes": 308567,
+        "bad_links": 1,
+        "linkdest": 0,
+        "error": ""
+      },
+      {
+        "status": 200,
+        "bytes": 308471,
+        "bad_links": 0,
+        "linkdest": 0,
+        "error": ""
+      }
+    ],
+    "bytes_variants": [
+      308471,
+      308567
+    ],
+    "max_bad_links": 1
+  },
+  {
+    "id": 2722,
+    "final_url": "https://www.grazitti.com/blog/become-a-futuristic-company-with-salesforce1/",
+    "class": "CLEAN",
+    "stale_samples": 0,
+    "samples": [
+      {
+        "status": 200,
+        "bytes": 311882,
+        "bad_links": 0,
+        "linkdest": 0,
+        "error": ""
+      },
+      {
+        "status": 200,
+        "bytes": 311882,
+        "bad_links": 0,
+        "linkdest": 0,
+        "error": ""
+      },
+      {
+        "status": 200,
+        "bytes": 311882,
+        "bad_links": 0,
+        "linkdest": 0,
+        "error": ""
+      }
+    ],
+    "bytes_variants": [
+      311882
+    ],
+    "max_bad_links": 0
+  },
+  {
+    "id": 3078,
+    "final_url": "https://www.grazitti.com/blog/discover-how-marketing-and-sales-integration-boosts-revenue/",
+    "class": "INTERMITTENT",
+    "stale_samples": 2,
+    "samples": [
+      {
+        "status": 200,
+        "bytes": 310317,
+        "bad_links": 0,
+        "linkdest": 0,
+        "error": ""
+      },
+      {
+        "status": 200,
+        "bytes": 310767,
+        "bad_links": 4,
+        "linkdest": 0,
+        "error": ""
+      },
+      {
+        "status": 200,
+        "bytes": 310767,
+        "bad_links": 4,
+        "linkdest": 0,
+        "error": ""
+      }
+    ],
+    "bytes_variants": [
+      310317,
+      310767
+    ],
+    "max_bad_links": 4
+  },
+  {
+    "id": 3167,
+    "final_url": "https://www.grazitti.com/blog/win-with-gamification-in-online-communities/",
+    "class": "INTERMITTENT",
+    "stale_samples": 1,
+    "samples": [
+      {
+        "status": 200,
+        "bytes": 308879,
+        "bad_links": 3,
+        "linkdest": 0,
+        "error": ""
+      },
+      {
+        "status": 200,
+        "bytes": 308611,
+        "bad_links": 0,
+        "linkdest": 0,
+        "error": ""
+      },
+      {
+        "status": 200,
+        "bytes": 308611,
+        "bad_links": 0,
+        "linkdest": 0,
+        "error": ""
+      }
+    ],
+    "bytes_variants": [
+      308611,
+      308879
+    ],
+    "max_bad_links": 3
+  },
+  {
+    "id": 3769,
+    "final_url": "https://www.grazitti.com/blog/reach-out-and-engage-better-with-marketos-smart-streams/",
+    "class": "INTERMITTENT",
+    "stale_samples": 1,
+    "samples": [
+      {
+        "status": 200,
+        "bytes": 308214,
+        "bad_links": 0,
+        "linkdest": 0,
+        "error": ""
+      },
+      {
+        "status": 200,
+        "bytes": 308401,
+        "bad_links": 2,
+        "linkdest": 0,
+        "error": ""
+      },
+      {
+        "status": 200,
+        "bytes": 308214,
+        "bad_links": 0,
+        "linkdest": 0,
+        "error": ""
+      }
+    ],
+    "bytes_variants": [
+      308214,
+      308401
+    ],
+    "max_bad_links": 2
+  },
+  {
+    "id": 4525,
+    "final_url": "https://www.grazitti.com/blog/community-management-made-easy-with-salesforce-communities-dashboards-2-0/",
+    "class": "CLEAN",
+    "stale_samples": 0,
+    "samples": [
+      {
+        "status": 200,
+        "bytes": 308598,
+        "bad_links": 0,
+        "linkdest": 0,
+        "error": ""
+      },
+      {
+        "status": 200,
+        "bytes": 308598,
+        "bad_links": 0,
+        "linkdest": 0,
+        "error": ""
+      },
+      {
+        "status": 200,
+        "bytes": 308598,
+        "bad_links": 0,
+        "linkdest": 0,
+        "error": ""
+      }
+    ],
+    "bytes_variants": [
+      308598
+    ],
+    "max_bad_links": 0
+  },
+  {
+    "id": 30696,
+    "final_url": "https://www.grazitti.com/blog/top-5-biggest-content-marketing-trends-for-2017/",
+    "class": "STALE_ALL",
+    "stale_samples": 3,
+    "samples": [
+      {
+        "status": 200,
+        "bytes": 304205,
+        "bad_links": 1,
+        "linkdest": 0,
+        "error": ""
+      },
+      {
+        "status": 200,
+        "bytes": 304205,
+        "bad_links": 1,
+        "linkdest": 0,
+        "error": ""
+      },
+      {
+        "status": 200,
+        "bytes": 304205,
+        "bad_links": 1,
+        "linkdest": 0,
+        "error": ""
+      }
+    ],
+    "bytes_variants": [
+      304205
+    ],
+    "max_bad_links": 1
+  },
+  {
+    "id": 30723,
+    "final_url": "https://www.grazitti.com/blog/5-top-big-data-trends-for-2017/",
+    "class": "INTERMITTENT",
+    "stale_samples": 1,
+    "samples": [
+      {
+        "status": 200,
+        "bytes": 304761,
+        "bad_links": 1,
+        "linkdest": 0,
+        "error": ""
+      },
+      {
+        "status": 200,
+        "bytes": 304677,
+        "bad_links": 0,
+        "linkdest": 0,
+        "error": ""
+      },
+      {
+        "status": 200,
+        "bytes": 304677,
+        "bad_links": 0,
+        "linkdest": 0,
+        "error": ""
+      }
+    ],
+    "bytes_variants": [
+      304677,
+      304761
+    ],
+    "max_bad_links": 1
+  },
+  {
+    "id": 31522,
+    "final_url": "https://www.grazitti.com/blog/5-tips-for-a-successful-email-marketing-strategy/",
+    "class": "INTERMITTENT",
+    "stale_samples": 1,
+    "samples": [
+      {
+        "status": 200,
+        "bytes": 305666,
+        "bad_links": 0,
+        "linkdest": 0,
+        "error": ""
+      },
+      {
+        "status": 200,
+        "bytes": 305666,
+        "bad_links": 0,
+        "linkdest": 0,
+        "error": ""
+      },
+      {
+        "status": 200,
+        "bytes": 305763,
+        "bad_links": 1,
+        "linkdest": 0,
+        "error": ""
+      }
+    ],
+    "bytes_variants": [
+      305666,
+      305763
+    ],
+    "max_bad_links": 1
+  },
+  {
+    "id": 31542,
+    "final_url": "https://www.grazitti.com/blog/13-essential-elements-of-a-user-centric-community-homepage/",
+    "class": "INTERMITTENT",
+    "stale_samples": 2,
+    "samples": [
+      {
+        "status": 200,
+        "bytes": 307431,
+        "bad_links": 0,
+        "linkdest": 0,
+        "error": ""
+      },
+      {
+        "status": 200,
+        "bytes": 307776,
+        "bad_links": 5,
+        "linkdest": 0,
+        "error": ""
+      },
+      {
+        "status": 200,
+        "bytes": 307776,
+        "bad_links": 5,
+        "linkdest": 0,
+        "error": ""
+      }
+    ],
+    "bytes_variants": [
+      307431,
+      307776
+    ],
+    "max_bad_links": 5
+  },
+  {
+    "id": 31569,
+    "final_url": "https://www.grazitti.com/blog/back-up-your-marketo-assets-with-m-hive/",
+    "class": "STALE_ALL",
+    "stale_samples": 3,
+    "samples": [
+      {
+        "status": 200,
+        "bytes": 305342,
+        "bad_links": 2,
+        "linkdest": 0,
+        "error": ""
+      },
+      {
+        "status": 200,
+        "bytes": 305342,
+        "bad_links": 2,
+        "linkdest": 0,
+        "error": ""
+      },
+      {
+        "status": 200,
+        "bytes": 305342,
+        "bad_links": 2,
+        "linkdest": 0,
+        "error": ""
+      }
+    ],
+    "bytes_variants": [
+      305342
+    ],
+    "max_bad_links": 2
+  },
+  {
+    "id": 31758,
+    "final_url": "https://www.grazitti.com/blog/grazitti-interactive-a-premier-google-partner-2/",
+    "class": "CLEAN",
+    "stale_samples": 0,
+    "samples": [
+      {
+        "status": 200,
+        "bytes": 305708,
+        "bad_links": 0,
+        "linkdest": 0,
+        "error": ""
+      },
+      {
+        "status": 200,
+        "bytes": 305708,
+        "bad_links": 0,
+        "linkdest": 0,
+        "error": ""
+      },
+      {
+        "status": 200,
+        "bytes": 305708,
+        "bad_links": 0,
+        "linkdest": 0,
+        "error": ""
+      }
+    ],
+    "bytes_variants": [
+      305708
+    ],
+    "max_bad_links": 0
+  },
+  {
+    "id": 32181,
+    "final_url": "https://www.grazitti.com/blog/manage-your-sales-meetings-on-the-go-at-any-event/",
+    "class": "INTERMITTENT",
+    "stale_samples": 1,
+    "samples": [
+      {
+        "status": 200,
+        "bytes": 304730,
+        "bad_links": 0,
+        "linkdest": 0,
+        "error": ""
+      },
+      {
+        "status": 200,
+        "bytes": 304730,
+        "bad_links": 0,
+        "linkdest": 0,
+        "error": ""
+      },
+      {
+        "status": 200,
+        "bytes": 304822,
+        "bad_links": 1,
+        "linkdest": 0,
+        "error": ""
+      }
+    ],
+    "bytes_variants": [
+      304730,
+      304822
+    ],
+    "max_bad_links": 1
+  },
+  {
+    "id": 32307,
+    "final_url": "https://www.grazitti.com/blog/top-6-content-marketing-challenges-that-b2b-companies-face/",
+    "class": "INTERMITTENT",
+    "stale_samples": 2,
+    "samples": [
+      {
+        "status": 200,
+        "bytes": 309430,
+        "bad_links": 1,
+        "linkdest": 0,
+        "error": ""
+      },
+      {
+        "status": 200,
+        "bytes": 309331,
+        "bad_links": 0,
+        "linkdest": 0,
+        "error": ""
+      },
+      {
+        "status": 200,
+        "bytes": 309430,
+        "bad_links": 1,
+        "linkdest": 0,
+        "error": ""
+      }
+    ],
+    "bytes_variants": [
+      309331,
+      309430
+    ],
+    "max_bad_links": 1
+  },
+  {
+    "id": 32309,
+    "final_url": "https://www.grazitti.com/blog/marketing-automation-insource-vs-outsource/",
+    "class": "INTERMITTENT",
+    "stale_samples": 1,
+    "samples": [
+      {
+        "status": 200,
+        "bytes": 306360,
+        "bad_links": 0,
+        "linkdest": 0,
+        "error": ""
+      },
+      {
+        "status": 200,
+        "bytes": 306460,
+        "bad_links": 1,
+        "linkdest": 0,
+        "error": ""
+      },
+      {
+        "status": 200,
+        "bytes": 306360,
+        "bad_links": 0,
+        "linkdest": 0,
+        "error": ""
+      }
+    ],
+    "bytes_variants": [
+      306360,
+      306460
+    ],
+    "max_bad_links": 1
+  },
+  {
+    "id": 32342,
+    "final_url": "https://www.grazitti.com/blog/salesforce-summer-17-release-blazing-a-trail-to-business-productivity/",
+    "class": "INTERMITTENT",
+    "stale_samples": 2,
+    "samples": [
+      {
+        "status": 200,
+        "bytes": 309579,
+        "bad_links": 1,
+        "linkdest": 0,
+        "error": ""
+      },
+      {
+        "status": 200,
+        "bytes": 309579,
+        "bad_links": 1,
+        "linkdest": 0,
+        "error": ""
+      },
+      {
+        "status": 200,
+        "bytes": 309500,
+        "bad_links": 0,
+        "linkdest": 0,
+        "error": ""
+      }
+    ],
+    "bytes_variants": [
+      309500,
+      309579
+    ],
+    "max_bad_links": 1
+  },
+  {
+    "id": 33801,
+    "final_url": "https://www.grazitti.com/blog/getting-started-with-google-analytics-via-google-tag-manager/",
+    "class": "INTERMITTENT",
+    "stale_samples": 1,
+    "samples": [
+      {
+        "status": 200,
+        "bytes": 308145,
+        "bad_links": 1,
+        "linkdest": 0,
+        "error": ""
+      },
+      {
+        "status": 200,
+        "bytes": 308035,
+        "bad_links": 0,
+        "linkdest": 0,
+        "error": ""
+      },
+      {
+        "status": 200,
+        "bytes": 308035,
+        "bad_links": 0,
+        "linkdest": 0,
+        "error": ""
+      }
+    ],
+    "bytes_variants": [
+      308035,
+      308145
+    ],
+    "max_bad_links": 1
+  },
+  {
+    "id": 34004,
+    "final_url": "https://www.grazitti.com/blog/cmx-summit-2017-a-must-visit-event-for-community-professionals/",
+    "class": "INTERMITTENT",
+    "stale_samples": 2,
+    "samples": [
+      {
+        "status": 200,
+        "bytes": 305129,
+        "bad_links": 0,
+        "linkdest": 0,
+        "error": ""
+      },
+      {
+        "status": 200,
+        "bytes": 305308,
+        "bad_links": 2,
+        "linkdest": 0,
+        "error": ""
+      },
+      {
+        "status": 200,
+        "bytes": 305308,
+        "bad_links": 2,
+        "linkdest": 0,
+        "error": ""
+      }
+    ],
+    "bytes_variants": [
+      305129,
+      305308
+    ],
+    "max_bad_links": 2
+  },
+  {
+    "id": 36431,
+    "final_url": "https://www.grazitti.com/blog/this-is-why-you-need-to-upgrade-to-angular-5-right-now-4-cant-lose/",
+    "class": "INTERMITTENT",
+    "stale_samples": 1,
+    "samples": [
+      {
+        "status": 200,
+        "bytes": 309212,
+        "bad_links": 4,
+        "linkdest": 0,
+        "error": ""
+      },
+      {
+        "status": 200,
+        "bytes": 308870,
+        "bad_links": 0,
+        "linkdest": 0,
+        "error": ""
+      },
+      {
+        "status": 200,
+        "bytes": 308870,
+        "bad_links": 0,
+        "linkdest": 0,
+        "error": ""
+      }
+    ],
+    "bytes_variants": [
+      308870,
+      309212
+    ],
+    "max_bad_links": 4
+  },
+  {
+    "id": 36531,
+    "final_url": "https://www.grazitti.com/blog/the-angular-6-journey-begins-the-release-of-angular-6/",
+    "class": "CLEAN",
+    "stale_samples": 0,
+    "samples": [
+      {
+        "status": 200,
+        "bytes": 306184,
+        "bad_links": 0,
+        "linkdest": 0,
+        "error": ""
+      },
+      {
+        "status": 200,
+        "bytes": 306184,
+        "bad_links": 0,
+        "linkdest": 0,
+        "error": ""
+      },
+      {
+        "status": 200,
+        "bytes": 306184,
+        "bad_links": 0,
+        "linkdest": 0,
+        "error": ""
+      }
+    ],
+    "bytes_variants": [
+      306184
+    ],
+    "max_bad_links": 0
+  },
+  {
+    "id": 36748,
+    "final_url": "https://www.grazitti.com/blog/11-angular-component-libraries-you-should-use-in-2018/",
+    "class": "INTERMITTENT",
+    "stale_samples": 2,
+    "samples": [
+      {
+        "status": 200,
+        "bytes": 315010,
+        "bad_links": 12,
+        "linkdest": 0,
+        "error": ""
+      },
+      {
+        "status": 200,
+        "bytes": 314021,
+        "bad_links": 0,
+        "linkdest": 0,
+        "error": ""
+      },
+      {
+        "status": 200,
+        "bytes": 315010,
+        "bad_links": 12,
+        "linkdest": 0,
+        "error": ""
+      }
+    ],
+    "bytes_variants": [
+      314021,
+      315010
+    ],
+    "max_bad_links": 12
+  },
+  {
+    "id": 38049,
+    "final_url": "https://www.grazitti.com/blog/top-5-things-to-consider-when-migrating-from-drupal-7-to-drupal-8/",
+    "class": "INTERMITTENT",
+    "stale_samples": 2,
+    "samples": [
+      {
+        "status": 200,
+        "bytes": 307247,
+        "bad_links": 0,
+        "linkdest": 0,
+        "error": ""
+      },
+      {
+        "status": 200,
+        "bytes": 307335,
+        "bad_links": 1,
+        "linkdest": 0,
+        "error": ""
+      },
+      {
+        "status": 200,
+        "bytes": 307335,
+        "bad_links": 1,
+        "linkdest": 0,
+        "error": ""
+      }
+    ],
+    "bytes_variants": [
+      307247,
+      307335
+    ],
+    "max_bad_links": 1
+  },
+  {
+    "id": 38358,
+    "final_url": "https://www.grazitti.com/blog/how-drush-makes-your-life-easier-in-drupal-8/",
+    "class": "INTERMITTENT",
+    "stale_samples": 1,
+    "samples": [
+      {
+        "status": 200,
+        "bytes": 306188,
+        "bad_links": 0,
+        "linkdest": 0,
+        "error": ""
+      },
+      {
+        "status": 200,
+        "bytes": 306281,
+        "bad_links": 1,
+        "linkdest": 0,
+        "error": ""
+      },
+      {
+        "status": 200,
+        "bytes": 306188,
+        "bad_links": 0,
+        "linkdest": 0,
+        "error": ""
+      }
+    ],
+    "bytes_variants": [
+      306188,
+      306281
+    ],
+    "max_bad_links": 1
+  },
+  {
+    "id": 47895,
+    "final_url": "https://www.grazitti.com/blog/seo-tool-guide-for-enterprises/",
+    "class": "CLEAN",
+    "stale_samples": 0,
+    "samples": [
+      {
+        "status": 200,
+        "bytes": 306942,
+        "bad_links": 0,
+        "linkdest": 0,
+        "error": ""
+      },
+      {
+        "status": 200,
+        "bytes": 306942,
+        "bad_links": 0,
+        "linkdest": 0,
+        "error": ""
+      },
+      {
+        "status": 200,
+        "bytes": 306942,
+        "bad_links": 0,
+        "linkdest": 0,
+        "error": ""
+      }
+    ],
+    "bytes_variants": [
+      306942
+    ],
+    "max_bad_links": 0
+  },
+  {
+    "id": 48174,
+    "final_url": "https://www.grazitti.com/resource/articles/grazitti-interactive-marketing-for-digital-natives-how-we-chose-our-name-and-tagline/",
+    "class": "STALE_ALL",
+    "stale_samples": 3,
+    "samples": [
+      {
+        "status": 200,
+        "bytes": 145041,
+        "bad_links": 1,
+        "linkdest": 0,
+        "error": ""
+      },
+      {
+        "status": 200,
+        "bytes": 145041,
+        "bad_links": 1,
+        "linkdest": 0,
+        "error": ""
+      },
+      {
+        "status": 200,
+        "bytes": 145041,
+        "bad_links": 1,
+        "linkdest": 0,
+        "error": ""
+      }
+    ],
+    "bytes_variants": [
+      145041
+    ],
+    "max_bad_links": 1
+  },
+  {
+    "id": 54960,
+    "final_url": "https://www.grazitti.com/resource/infographics/demystifying-the-leads-funnel/",
+    "class": "CLEAN",
+    "stale_samples": 0,
+    "samples": [
+      {
+        "status": 200,
+        "bytes": 139672,
+        "bad_links": 0,
+        "linkdest": 0,
+        "error": ""
+      },
+      {
+        "status": 200,
+        "bytes": 139672,
+        "bad_links": 0,
+        "linkdest": 0,
+        "error": ""
+      },
+      {
+        "status": 200,
+        "bytes": 139672,
+        "bad_links": 0,
+        "linkdest": 0,
+        "error": ""
+      }
+    ],
+    "bytes_variants": [
+      139672
+    ],
+    "max_bad_links": 0
+  },
+  {
+    "id": 54971,
+    "final_url": "https://www.grazitti.com/resource/infographics/top-10-big-data-facts/",
+    "class": "INTERMITTENT",
+    "stale_samples": 1,
+    "samples": [
+      {
+        "status": 200,
+        "bytes": 139563,
+        "bad_links": 0,
+        "linkdest": 0,
+        "error": ""
+      },
+      {
+        "status": 200,
+        "bytes": 139563,
+        "bad_links": 0,
+        "linkdest": 0,
+        "error": ""
+      },
+      {
+        "status": 200,
+        "bytes": 139678,
+        "bad_links": 1,
+        "linkdest": 0,
+        "error": ""
+      }
+    ],
+    "bytes_variants": [
+      139563,
+      139678
+    ],
+    "max_bad_links": 1
+  }
+]

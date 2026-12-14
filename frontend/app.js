@@ -312,7 +312,7 @@ const isAllowedOrigin = (origin) => {
   if (!origin) return true;
   let host;
   try { host = new URL(origin).hostname; } catch { return false; }
-  if (host === 'localhost' || host === '127.0.0.1' || host === '::1') return true;
+  if (host === 'localhost' || /^127\./.test(host) || host === '::1') return true;
   // Private IPv4 ranges (10.x, 172.16-31.x, 192.168.x) and link-local 169.254.x
   if (
     /^(10\.|192\.168\.|169\.254\.)/.test(host) ||
@@ -459,9 +459,25 @@ app.get('/', async (req, res) => {
   }
 });
 
+let lastEnvMtime = 0;
+const getEnvMtime = () => {
+  try {
+    return fs.statSync(path.join(PROJECT_ROOT, '.env')).mtimeMs;
+  } catch {
+    return 0;
+  }
+};
+
 app.get('/api/sites', async (req, res) => {
   const cacheKey = 'api:sites';
-  
+
+  // Bust cache immediately when .env changes on disk (e.g. `./matrix host ...`).
+  const envMtime = getEnvMtime();
+  if (envMtime !== lastEnvMtime) {
+    lastEnvMtime = envMtime;
+    await invalidateSitesCache();
+  }
+
   // Try cache first
   const cached = await cacheGet(cacheKey);
   if (cached) {
@@ -1339,9 +1355,8 @@ app.get('/api/health/:siteName', async (req, res) => {
       return res.json({ success: true, site: siteName, healthy: false, reason: 'Site not running or no port' });
     }
     
-    const lanIp = process.env.MATRIX_LAN_IP || 'localhost';
     const probeUrl = `http://127.0.0.1:${site.port}`;
-    const displayUrl = `http://${lanIp}:${site.port}`;
+    const displayUrl = site.localUrl || `http://localhost:${site.port}`;
     const startTime = Date.now();
 
     try {

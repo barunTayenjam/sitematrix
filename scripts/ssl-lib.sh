@@ -63,12 +63,15 @@ generate_site_cert() {
     mkdir -p "$cert_dir"
 
     if command -v mkcert >/dev/null 2>&1; then
-        # Include the LAN IP: sites are browsed as https://<lan-ip>:<https_port>.
+        # Include localhost, loopback, LAN IP, and configured HOST_IP if custom IPv4.
         local lan_ip=""
         lan_ip=$(get_lan_ip 2>/dev/null || true)
         local names=("localhost" "127.0.0.1" "${site}.test" "*.${site}.test")
-        if [[ -n "$lan_ip" && "$lan_ip" != "localhost" ]]; then
+        if [[ -n "$lan_ip" && "$lan_ip" != "localhost" && "$lan_ip" != "127.0.0.1" ]]; then
             names+=("$lan_ip")
+        fi
+        if [[ -n "${HOST_IP:-}" && "$HOST_IP" != "localhost" && "$HOST_IP" != "127.0.0.1" && "$HOST_IP" != "$lan_ip" ]]; then
+            names+=("$HOST_IP")
         fi
 
         # Use mkcert to generate a trusted certificate
@@ -95,13 +98,15 @@ generate_openssl_cert() {
     local server_cert="$cert_dir/server.crt"
     local server_key="$cert_dir/server.key"
 
-    # SAN must cover the LAN IP: sites are browsed as https://<lan-ip>:<https_port>
-    # (mkcert is optional; the openssl fallback is the common path).
+    # SAN covers localhost, 127.0.0.1, LAN IP, and configured HOST_IP if custom IPv4.
     local lan_ip=""
     lan_ip=$(get_lan_ip 2>/dev/null || true)
     local san="DNS:localhost,DNS:${site}.test,IP:127.0.0.1,IP:::1"
-    if [[ -n "$lan_ip" && "$lan_ip" != "localhost" ]]; then
+    if [[ -n "$lan_ip" && "$lan_ip" != "localhost" && "$lan_ip" != "127.0.0.1" ]]; then
         san="${san},IP:${lan_ip}"
+    fi
+    if [[ -n "${HOST_IP:-}" && "$HOST_IP" != "localhost" && "$HOST_IP" != "127.0.0.1" && "$HOST_IP" != "$lan_ip" ]]; then
+        san="${san},IP:${HOST_IP}"
     fi
 
     # Generate RSA 2048 key and self-signed cert with SAN
@@ -174,7 +179,7 @@ domain() {
 
     # Ask for confirmation unless --yes is given
     if [[ "$force" != "true" && -t 0 ]]; then
-        read -r -p "Add '${hostname}' to /etc/hosts pointing to your LAN IP? (y/N) " response
+        read -r -p "Add '${hostname}' to /etc/hosts pointing to 127.0.0.1? (y/N) " response
         response=$(echo "$response" | tr '[:upper:]' '[:lower:]')
         if [[ "$response" != "y" && "$response" != "yes" ]]; then
             log_info "Skipping /etc/hosts modification."
@@ -182,23 +187,16 @@ domain() {
         fi
     fi
 
-    # Get LAN IP and add to /etc/hosts
-    local lan_ip
-    lan_ip=$(get_lan_ip)
-    if [[ -n "$lan_ip" ]]; then
-        # Append to /etc/hosts using sudo; graceful failure if sudo not available
-        if sudo sh -c "echo '${lan_ip} ${hostname}' >> /etc/hosts" 2>/dev/null; then
-            log_info "Added '${hostname}' (${lan_ip}) to /etc/hosts."
-        else
-            # Fallback: instruct user to add manually
-            log_warning "Could not modify /etc/hosts via sudo."
-            log_info "Please add manually: ${lan_ip} ${hostname}"
-            # Still exit 0 so the workflow isn't broken
-            return 0
-        fi
+    # Add loopback entry to /etc/hosts (stable across Wi-Fi/hotspot IP changes)
+    local hosts_ip="127.0.0.1"
+    if sudo sh -c "echo '${hosts_ip} ${hostname}' >> /etc/hosts" 2>/dev/null; then
+        log_info "Added '${hostname}' (${hosts_ip}) to /etc/hosts."
     else
-        log_warning "Could not determine LAN IP."
-        log_info "Please add '${hostname}' to /etc/hosts manually."
+        # Fallback: instruct user to add manually
+        log_warning "Could not modify /etc/hosts via sudo."
+        log_info "Please add manually: ${hosts_ip} ${hostname}"
+        # Still exit 0 so the workflow isn't broken
+        return 0
     fi
 
     return 0
@@ -504,10 +502,10 @@ cmd_ssl() {
     if [[ "$json" == "true" ]]; then
         local cert_source="openssl"
         command -v mkcert >/dev/null 2>&1 && cert_source="mkcert"
-        local fingerprint lan_ip
+        local fingerprint host_name
         fingerprint=$(site_cert_fingerprint "${site}")
-        lan_ip=$(get_lan_ip 2>/dev/null || echo "localhost")
-        output_json "{\"success\":true,\"site\":\"${site}\",\"http_port\":${http_port},\"https_port\":${https_port},\"https_url\":\"https://${lan_ip}:${https_port}\",\"cert_source\":\"${cert_source}\",\"fingerprint\":\"${fingerprint}\"}"
+        host_name="${HOST_IP:-localhost}"
+        output_json "{\"success\":true,\"site\":\"${site}\",\"http_port\":${http_port},\"https_port\":${https_port},\"https_url\":\"https://${host_name}:${https_port}\",\"cert_source\":\"${cert_source}\",\"fingerprint\":\"${fingerprint}\"}"
     fi
 
     return 0

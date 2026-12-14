@@ -1,0 +1,10 @@
+{
+  "origin": "http://192.168.31.207:8203",
+  "total_sitemap_urls": 3495,
+  "fetched_this_run": 3454,
+  "failed_this_run": 1,
+  "total_processed": 3494,
+  "remaining": 1,
+  "duration_sec": 1600,
+  "csv": "/Users/barun.tayenjam/Documents/Code/wordpress-matrix/tag-link-audit/tag-links-http.csv"
+}

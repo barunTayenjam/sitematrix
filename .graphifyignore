@@ -8,6 +8,11 @@ vendor/
 vendor/**
 wp_*/
 wp_/**
+!wp_su26/
+!wp_su26/wp-content/
+!wp_su26/wp-content/themes/
+!wp_su26/wp-content/themes/seoinux-child/
+!wp_su26/wp-content/themes/seoinux-child/**
 ssl-certs/
 ssl-certs/**
 logs/

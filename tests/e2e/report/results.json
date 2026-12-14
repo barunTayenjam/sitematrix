@@ -1,0 +1,1699 @@
+{
+  "config": {
+    "argv": [
+      "/Users/barun.tayenjam/.nvm/versions/node/v22.14.0/bin/node",
+      "/Users/barun.tayenjam/Documents/Code/wordpress-matrix/tests/e2e/node_modules/.bin/playwright",
+      "test"
+    ],
+    "configFile": "/Users/barun.tayenjam/Documents/Code/wordpress-matrix/tests/e2e/playwright.config.js",
+    "rootDir": "/Users/barun.tayenjam/Documents/Code/wordpress-matrix/tests/e2e",
+    "failOnFlakyTests": false,
+    "forbidOnly": false,
+    "fullyParallel": false,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "actualWorkers": 1
+    },
+    "preserveOutput": "always",
+    "projects": [
+      {
+        "outputDir": "/Users/barun.tayenjam/Documents/Code/wordpress-matrix/tests/e2e/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "",
+        "name": "",
+        "testDir": "/Users/barun.tayenjam/Documents/Code/wordpress-matrix/tests/e2e",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 30000
+      }
+    ],
+    "filteredProjects": [
+      {
+        "grep": {},
+        "grepInvert": null,
+        "outputDir": "/Users/barun.tayenjam/Documents/Code/wordpress-matrix/tests/e2e/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "name": "",
+        "testDir": "/Users/barun.tayenjam/Documents/Code/wordpress-matrix/tests/e2e",
+        "snapshotDir": "/Users/barun.tayenjam/Documents/Code/wordpress-matrix/tests/e2e",
+        "testIgnore": [],
+        "testMatch": "**/*.@(spec|test).?(c|m)[jt]s?(x)",
+        "timeout": 30000,
+        "use": {
+          "baseURL": "https://192.168.31.207:9213/",
+          "ignoreHTTPSErrors": true,
+          "viewport": {
+            "width": 1280,
+            "height": 900
+          },
+          "actionTimeout": 30000,
+          "navigationTimeout": 45000,
+          "screenshot": "only-on-failure",
+          "video": "retain-on-failure"
+        },
+        "dependencies": [],
+        "ignoreSnapshots": false,
+        "__projectId": ""
+      }
+    ],
+    "quiet": false,
+    "reporter": [
+      [
+        "list",
+        null
+      ],
+      [
+        "json",
+        {
+          "outputFile": "report/results.json"
+        }
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "shard": null,
+    "tags": [],
+    "updateSnapshots": "default",
+    "updateSourceMethod": "patch",
+    "version": "1.64.0",
+    "workers": 1,
+    "webServer": null
+  },
+  "suites": [
+    {
+      "title": "tests/pages.spec.js",
+      "file": "tests/pages.spec.js",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "welcome redirects to homepage",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2510,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-11T08:03:18.892Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "5985b2610f7111b622a3-4cda8d2716b75368e84e",
+          "file": "tests/pages.spec.js",
+          "line": 32,
+          "column": 1
+        },
+        {
+          "title": "checkout with empty cart redirects to cart",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1460,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-11T08:03:21.408Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "5985b2610f7111b622a3-62a283b47f61f7ee1c9c",
+          "file": "tests/pages.spec.js",
+          "line": 37,
+          "column": 1
+        },
+        {
+          "title": "order thank-you page renders with real completed order 2749",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1488,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-11T08:03:22.877Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "5985b2610f7111b622a3-97ed577987c0b3eef375",
+          "file": "tests/pages.spec.js",
+          "line": 42,
+          "column": 1
+        },
+        {
+          "title": "yoast sitemap XML fetch via API",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 188,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-11T08:03:24.374Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "5985b2610f7111b622a3-6fff8020cc1b4ef1088d",
+          "file": "tests/pages.spec.js",
+          "line": 48,
+          "column": 1
+        }
+      ],
+      "suites": [
+        {
+          "title": "static pages",
+          "file": "tests/pages.spec.js",
+          "line": 19,
+          "column": 6,
+          "specs": [
+            {
+              "title": "homepage renders [/]",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 4449,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-11T08:02:49.607Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "5985b2610f7111b622a3-88465b70d47e0b2ef9e1",
+              "file": "tests/pages.spec.js",
+              "line": 21,
+              "column": 5
+            },
+            {
+              "title": "products listing renders [/alteryx-products/]",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 1467,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-11T08:02:54.385Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "5985b2610f7111b622a3-efe3a717e778f65a64e6",
+              "file": "tests/pages.spec.js",
+              "line": 21,
+              "column": 5
+            },
+            {
+              "title": "quote thank-you renders [/thank-you-qoute/]",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 1504,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-11T08:02:55.859Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "5985b2610f7111b622a3-dffb40baedb6e91f47ec",
+              "file": "tests/pages.spec.js",
+              "line": 21,
+              "column": 5
+            },
+            {
+              "title": "resources renders [/resources/]",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 1546,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-11T08:02:57.371Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "5985b2610f7111b622a3-6130f27a8a4c3811cb3b",
+              "file": "tests/pages.spec.js",
+              "line": 21,
+              "column": 5
+            },
+            {
+              "title": "connector renders [/connector/]",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 1597,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-11T08:02:58.928Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "5985b2610f7111b622a3-5958a4bc4e03287a93e2",
+              "file": "tests/pages.spec.js",
+              "line": 21,
+              "column": 5
+            },
+            {
+              "title": "search results renders [/search/?s=connector]",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 1401,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-11T08:03:00.534Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "5985b2610f7111b622a3-74ec9f8a0424a7e846b6",
+              "file": "tests/pages.spec.js",
+              "line": 21,
+              "column": 5
+            },
+            {
+              "title": "sitemap page renders [/sitemap/]",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 1352,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-11T08:03:01.942Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "5985b2610f7111b622a3-dbe988cd0b82422bcef4",
+              "file": "tests/pages.spec.js",
+              "line": 21,
+              "column": 5
+            },
+            {
+              "title": "talk to expert renders [/talk-to-expert/]",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 1548,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-11T08:03:03.300Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "5985b2610f7111b622a3-5398561acd4619e72349",
+              "file": "tests/pages.spec.js",
+              "line": 21,
+              "column": 5
+            },
+            {
+              "title": "faq renders [/faq/]",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 1531,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-11T08:03:04.855Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "5985b2610f7111b622a3-0c48a7f2caf32be643c0",
+              "file": "tests/pages.spec.js",
+              "line": 21,
+              "column": 5
+            },
+            {
+              "title": "help renders [/help/]",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 6185,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-11T08:03:06.392Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "5985b2610f7111b622a3-d7fafed551368325f0db",
+              "file": "tests/pages.spec.js",
+              "line": 21,
+              "column": 5
+            },
+            {
+              "title": "my account renders [/my-account/]",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 1518,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-11T08:03:12.583Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "5985b2610f7111b622a3-1821c5e6cd20287311f5",
+              "file": "tests/pages.spec.js",
+              "line": 21,
+              "column": 5
+            },
+            {
+              "title": "cart (empty) renders [/cart/]",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 1722,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-11T08:03:14.107Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "5985b2610f7111b622a3-b1cd9fa603e56b95d48d",
+              "file": "tests/pages.spec.js",
+              "line": 21,
+              "column": 5
+            },
+            {
+              "title": "welcome page renders [/welcome/]",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 3042,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-11T08:03:15.842Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "5985b2610f7111b622a3-236101ac6f47068290e3",
+              "file": "tests/pages.spec.js",
+              "line": 21,
+              "column": 5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "tests/products.spec.js",
+      "file": "tests/products.spec.js",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "variable product has variation selector",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1404,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-11T08:03:57.925Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "3df930c393ff4e92d115-a326ca09e8855747651f",
+          "file": "tests/products.spec.js",
+          "line": 22,
+          "column": 1
+        },
+        {
+          "title": "custom connector add-to-cart form validates required fields",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2177,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-11T08:03:59.337Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "3df930c393ff4e92d115-aa74691f2201629175b1",
+          "file": "tests/products.spec.js",
+          "line": 28,
+          "column": 1
+        }
+      ],
+      "suites": [
+        {
+          "title": "product pages",
+          "file": "tests/products.spec.js",
+          "line": 12,
+          "column": 6,
+          "specs": [
+            {
+              "title": "sap-s-4-hana-cloud renders product page",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 1392,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-11T08:03:24.577Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "3df930c393ff4e92d115-9747a76b4a1d432be011",
+              "file": "tests/products.spec.js",
+              "line": 14,
+              "column": 5
+            },
+            {
+              "title": "custom-connector renders product page",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 1443,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-11T08:03:25.979Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "3df930c393ff4e92d115-a71014b2847211ebc22a",
+              "file": "tests/products.spec.js",
+              "line": 14,
+              "column": 5
+            },
+            {
+              "title": "bazaarvoice renders product page",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 1467,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-11T08:03:27.428Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "3df930c393ff4e92d115-e7c258323c5590ee1982",
+              "file": "tests/products.spec.js",
+              "line": 14,
+              "column": 5
+            },
+            {
+              "title": "azure-analysis-services renders product page",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 1462,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-11T08:03:28.902Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "3df930c393ff4e92d115-cc445bfd6fb9115881a8",
+              "file": "tests/products.spec.js",
+              "line": 14,
+              "column": 5
+            },
+            {
+              "title": "ssas-tabular renders product page",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 1388,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-11T08:03:30.370Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "3df930c393ff4e92d115-c42857b774c78bf621ae",
+              "file": "tests/products.spec.js",
+              "line": 14,
+              "column": 5
+            },
+            {
+              "title": "adp-automatic-data-processing renders product page",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 1532,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-11T08:03:31.764Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "3df930c393ff4e92d115-eab040f8ff1ec6a2abb9",
+              "file": "tests/products.spec.js",
+              "line": 14,
+              "column": 5
+            },
+            {
+              "title": "sql-server-analysis-services renders product page",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 1488,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-11T08:03:33.301Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "3df930c393ff4e92d115-a099f3067b3822cb605a",
+              "file": "tests/products.spec.js",
+              "line": 14,
+              "column": 5
+            },
+            {
+              "title": "linkedin-ads renders product page",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 1560,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-11T08:03:34.796Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "3df930c393ff4e92d115-63b1719c768cc851cfa9",
+              "file": "tests/products.spec.js",
+              "line": 14,
+              "column": 5
+            },
+            {
+              "title": "youtube-analytics renders product page",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 1796,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-11T08:03:36.364Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "3df930c393ff4e92d115-7c0a78a43435bb36c860",
+              "file": "tests/products.spec.js",
+              "line": 14,
+              "column": 5
+            },
+            {
+              "title": "smartsheet renders product page",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 2044,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-11T08:03:38.167Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "3df930c393ff4e92d115-6fc74dcd32f8965d9570",
+              "file": "tests/products.spec.js",
+              "line": 14,
+              "column": 5
+            },
+            {
+              "title": "google-cloud-storage renders product page",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 1434,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-11T08:03:40.221Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "3df930c393ff4e92d115-0a72a4a8fe9ecb664e59",
+              "file": "tests/products.spec.js",
+              "line": 14,
+              "column": 5
+            },
+            {
+              "title": "asana renders product page",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 1553,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-11T08:03:41.661Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "3df930c393ff4e92d115-2e06e3e83ce3a4dbcc68",
+              "file": "tests/products.spec.js",
+              "line": 14,
+              "column": 5
+            },
+            {
+              "title": "survey-monkey renders product page",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 1923,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-11T08:03:43.223Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "3df930c393ff4e92d115-1355036174be50d50100",
+              "file": "tests/products.spec.js",
+              "line": 14,
+              "column": 5
+            },
+            {
+              "title": "basecamp renders product page",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 1667,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-11T08:03:45.164Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "3df930c393ff4e92d115-3ec843ab9de1a01b9866",
+              "file": "tests/products.spec.js",
+              "line": 14,
+              "column": 5
+            },
+            {
+              "title": "microsoft-dynamics-crm renders product page",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 1517,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-11T08:03:46.842Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "3df930c393ff4e92d115-bf0f46037d9d595c29e0",
+              "file": "tests/products.spec.js",
+              "line": 14,
+              "column": 5
+            },
+            {
+              "title": "yelp renders product page",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 1469,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-11T08:03:48.365Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "3df930c393ff4e92d115-215c5e5a6769d9021d7b",
+              "file": "tests/products.spec.js",
+              "line": 14,
+              "column": 5
+            },
+            {
+              "title": "yext renders product page",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 1799,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-11T08:03:49.844Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "3df930c393ff4e92d115-3e2947fcaf71f47f5a41",
+              "file": "tests/products.spec.js",
+              "line": 14,
+              "column": 5
+            },
+            {
+              "title": "doubleclick-dcm renders product page",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 1821,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-11T08:03:51.650Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "3df930c393ff4e92d115-302420f19b1676419f30",
+              "file": "tests/products.spec.js",
+              "line": 14,
+              "column": 5
+            },
+            {
+              "title": "youtube renders product page",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 1406,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-11T08:03:53.484Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "3df930c393ff4e92d115-adff138b63a54abdaf5d",
+              "file": "tests/products.spec.js",
+              "line": 14,
+              "column": 5
+            },
+            {
+              "title": "lithium renders product page",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 1484,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-11T08:03:54.899Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "3df930c393ff4e92d115-8f5bfc9ea0b97a391bd3",
+              "file": "tests/products.spec.js",
+              "line": 14,
+              "column": 5
+            },
+            {
+              "title": "google-tag-manager renders product page",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 1529,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-11T08:03:56.390Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "3df930c393ff4e92d115-d4feab207fa8d9e189f5",
+              "file": "tests/products.spec.js",
+              "line": 14,
+              "column": 5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "tests/purchase.spec.js",
+      "file": "tests/purchase.spec.js",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "purchase flow",
+          "file": "tests/purchase.spec.js",
+          "line": 3,
+          "column": 6,
+          "specs": [
+            {
+              "title": "add variation to cart + checkout visible (stop before Place Order)",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "failed",
+                      "duration": 9889,
+                      "error": {
+                        "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoContainText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator: locator('body')\nTimeout: 5000ms\n\u001b[32m- Expected substring  -   1\u001b[39m\n\u001b[31m+ Received string     + 383\u001b[39m\n\n\u001b[32m- Custom Connector\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+ \u001b[43m\t\u001b[49m\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+ \u001b[43m\t\t\t\t\t\u001b[49m\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+ \u001b[43m\t\u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m\t\t\u001b[49m\u001b[39m\n\u001b[31m+ \t\t\tLet Team Grazitti walk you through our Alteryx Connectors. Talk to an Expert!\u001b[43m\t\t\u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m        \u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m            \u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m            \t                \u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m\t\t    \t\u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m\t\t        \t\u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m\t\t    \t\u001b[49m\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+ \t\t    \tHome\u001b[39m\n\u001b[31m+ Connectors\u001b[39m\n\u001b[31m+  Resources\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+ \tBlog\u001b[39m\n\u001b[31m+ \tUse Cases\u001b[39m\n\u001b[31m+ \tVideos\u001b[39m\n\u001b[31m+ \tInfographics\u001b[39m\n\u001b[31m+ \tE-Books\u001b[39m\n\u001b[31m+ \tWebinar\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+  Partner\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+ \tAlteryx Reseller\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+ Help\u001b[39m\n\u001b[31m+ FAQ\u001b[39m\n\u001b[31m+ Cart\u001b[39m\n\u001b[31m+ (Untitled)\u001b[39m\n\u001b[31m+ Login\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+ \tSign In\u001b[39m\n\u001b[31m+ \tRegister\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+ \u001b[43m            \u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m        \u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m    \u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m\t\u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m\t\t\t\t\u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m\t\t\t\t\u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m\t\t\t\t\t\u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m\t\t\t\t\t\t\u001b[49m\u001b[39m\n\u001b[31m+ \t\t\t\t\t        Connect Alteryx with more Platforms\u001b[39m\n\u001b[31m+ \u001b[43m\t\t\t\t\t    \u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m\t\t\t\t\t    \u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m\t\t\t\t\t\u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m\t\t\t\t\u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m\t\t\t\u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m\t\t\t\u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m\t\t\u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m\t\t\u001b[49m\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+ \u001b[43m\t\u001b[49m\u001b[39m\n\u001b[31m+ \t\tCart\u001b[43m\t\u001b[49m\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+ \u001b[43m\t\u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m\t\u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m\t\t\u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m\t\u001b[49m\u001b[39m\n\u001b[31m+ \t\tYour cart is currently empty.\u001b[43m\t\u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m\t\u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m\t\t\u001b[49m\u001b[39m\n\u001b[31m+ \t\t\tReturn to shop\u001b[43m\t\t\u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m\t\u001b[49m\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+ \u001b[43m\t\u001b[49m\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+ \u001b[43m\t\u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m\t\t\u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m\t\u001b[49m\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+ \u001b[43m\t\u001b[49m\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+ \u001b[43m\t\u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m    \u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m        \u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m                            \u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m                \u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m    \u001b[49m\u001b[39m\n\u001b[31m+         Watch Grazitti's Alteryx Connectors in Action\u001b[39m\n\u001b[31m+         Learn more by signing up for a personalized demo.\u001b[39m\n\u001b[31m+ \u001b[43m    \u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m    \u001b[49m\u001b[39m\n\u001b[31m+         REQUEST A DEMOPlease wait for sometime, before applying for another trial.\u001b[39m\n\u001b[31m+ \u001b[43m     \u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m    \u001b[49m\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+ \u001b[43m                      \u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m            \u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m            \t\u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m            \t\t\u001b[49m\u001b[39m\n\u001b[31m+     \t\t        \t© 2026 Grazitti Interactive. All rights reserved.\u001b[39m\n\u001b[31m+ \u001b[43m    \t\t        \t\u001b[49m\u001b[39m\n\u001b[31m+     \t\t        \t\tSitemap\u001b[39m\n\u001b[31m+     \t\t        \t\tPrivacy Policy\u001b[39m\n\u001b[31m+     \t\t        \t\t EULA\u001b[39m\n\u001b[31m+     \t\t        \t\t Terms and Conditions\u001b[39m\n\u001b[31m+ \u001b[43m    \t\t        \t\u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m    \t            \u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m                \u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m            \u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m        \u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m        \u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m        \u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m\t\t\u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m\t\t\t\u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m\t\t\t\t\u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m\t\t\t\t\t\u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m\t\t\t\t\t\u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m                    \u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m                    \u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m                    \u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m                    \u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m\t\t\t\t\u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m\t\t\t\u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m\t\t\u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m    \u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m    \u001b[49m\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+ \u001b[43m    \u001b[49m\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+ \u001b[43m    \u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m        \u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m            \u001b[49m\u001b[39m\n\u001b[31m+                 ×\u001b[39m\n\u001b[31m+ \u001b[43m            \u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m            \u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m                \u001b[49m\u001b[39m\n\u001b[31m+                 Thank you for requesting a demo!\u001b[39m\n\u001b[31m+ \u001b[43m                \u001b[49m\u001b[39m\n\u001b[31m+                 Our technical team will get in touch with you shortly.\u001b[39m\n\u001b[31m+ \u001b[43m             \u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m        \u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m    \u001b[49m\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+ \u001b[43m    \u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m        \u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m            \u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m                \u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m                    \u001b[49m\u001b[39m\n\u001b[31m+                         ×\u001b[39m\n\u001b[31m+                         Request A Demo\u001b[39m\n\u001b[31m+ \u001b[43m                    \u001b[49m\u001b[39m\n\u001b[31m+                     *Name **Email Address **Job Title**Phone Number*Company Name **Industry*Select Industry*Agriculture Travel, Recreation and Leisure Telecommunications Hi-Tech Services Real Estate & Construction Manufacturing    Healthcare, Pharmaceuticals & Biotech BFSI Energy & Utilities Education Consumer Services Business Services Retail & Ecommerce Media & Entertainment Other *Country *Select...AbkhaziaAfghanistanAlbaniaAlgeriaAndorraAngolaAntigua and BarbudaArgentinaArmeniaAustraliaAustriaAzerbaijanBahamasBahrainBangladeshBarbadosBelarusBelgiumBelizeBeninBhutanBoliviaBosnia and HerzegovinaBotswanaBrazilBruneiBulgariaBurkina FasoBurmaBurundiCÃ´te d'IvoireCambodiaCameroonCanadaCape VerdeCentral African RepublicChadChileChinaColombiaComorosCongoCook IslandsCosta RicaCroatiaCubaCyprusCzech RepublicDenmarkDjiboutiDominicaDominican RepublicEast TimorEcuadorEgyptEl SalvadorEquatorial GuineaEritreaEstoniaEthiopiaFijiFinlandFranceGabonGambiaGeorgiaGermanyGhanaGreeceGrenadaGuatemalaGuineaGuinea-BissauGuyanaHaitiHondurasHungaryIcelandIndiaIndonesiaIranIraqIrelandIsraelItalyIvory CoastJamaicaJapanJordanKazakhstanKenyaKiribatiKorea, NorthKorea, SouthKosovoKuwaitKyrgyzstanLaosLatviaLebanonLesothoLiberiaLibyaLiechtensteinLithuaniaLuxembourgMacedoniaMadagascarMalawiMalaysiaMaldivesMaliMaltaMarshall IslandsMauritaniaMauritiusMexicoMicronesiaMoldovaMonacoMongoliaMontenegroMoroccoMozambiqueMyanmar / BurmaNagorno-KarabakhNamibiaNauruNepalNetherlandsNew ZealandNicaraguaNigerNigeriaNiueNorthern CyprusNorwayOmanPakistanPalauPalestinePanamaPapua New GuineaParaguayPeruPhilippinesPolandPortugalQatarRomaniaRussiaRwandaSÃ£o TomÃ© and PrÃ­ncipeSahrawi Arab Democratic RepublicSaint Kitts and NevisSaint LuciaSaint Vincent and the GrenadinesSamoaSan MarinoSaudi ArabiaSenegalSerbiaSeychellesSierra LeoneSingaporeSlovakiaSloveniaSolomon IslandsSomaliaSomalilandSouth AfricaSouth OssetiaSpainSri LankaSudanSurinameSwazilandSwedenSwitzerlandSyriaTaiwanTajikistanTanzaniaThailandTimor-Leste / East TimorTogoTongaTrinidad and TobagoTunisiaTurkeyTurkmenistanTuvaluUgandaUkraineUnited Arab EmiratesUnited KingdomUnited StatesUruguayUzbekistanVanuatuVatican CityVenezuelaVietnamYemenZambiaZimbabwe*Message*** Check here to indicate that you have read and agree to the terms of the End User License Agreement.**I understand and agree that the information submitted in this form will be transmitted to, stored and processed by Grazitti Interactive, in accordance with their Privacy Policy.Submit\u001b[39m\n\u001b[31m+ \u001b[43m                    \u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m                \u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m            \u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m        \u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m    \u001b[49m\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+ \u001b[43m  \u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m    \u001b[49m\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+ \u001b[43m      \u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m      \u001b[49m\u001b[39m\n\u001b[31m+         Get In Touch\u001b[39m\n\u001b[31m+         ×\u001b[39m\n\u001b[31m+ \u001b[43m      \u001b[49m\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+ \u001b[43m      \u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m      \u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m        \u001b[49m\u001b[39m\n\u001b[31m+ ******Select Industry*Agriculture Travel, Recreation and Leisure Telecommunications Hi-Tech Services Real Estate & Construction Manufacturing    Healthcare, Pharmaceuticals & Biotech BFSI Energy & Utilities Education Consumer Services Business Services Retail & Ecommerce Media & Entertainment Other *Country*AbkhaziaAfghanistanAlbaniaAlgeriaAndorraAngolaAntigua and BarbudaArgentinaArmeniaAustraliaAustriaAzerbaijanBahamasBahrainBangladeshBarbadosBelarusBelgiumBelizeBeninBhutanBoliviaBosnia and HerzegovinaBotswanaBrazilBruneiBulgariaBurkina FasoBurmaBurundiCÃ´te d'IvoireCambodiaCameroonCanadaCape VerdeCentral African RepublicChadChileChinaColombiaComorosCongoCook IslandsCosta RicaCroatiaCubaCyprusCzech RepublicDenmarkDjiboutiDominicaDominican RepublicEast TimorEcuadorEgyptEl SalvadorEquatorial GuineaEritreaEstoniaEthiopiaFijiFinlandFranceGabonGambiaGeorgiaGermanyGhanaGreeceGrenadaGuatemalaGuineaGuinea-BissauGuyanaHaitiHondurasHungaryIcelandIndiaIndonesiaIranIraqIrelandIsraelItalyIvory CoastJamaicaJapanJordanKazakhstanKenyaKiribatiKorea, NorthKorea, SouthKosovoKuwaitKyrgyzstanLaosLatviaLebanonLesothoLiberiaLibyaLiechtensteinLithuaniaLuxembourgMacedoniaMadagascarMalawiMalaysiaMaldivesMaliMaltaMarshall IslandsMauritaniaMauritiusMexicoMicronesiaMoldovaMonacoMongoliaMontenegroMoroccoMozambiqueMyanmar / BurmaNagorno-KarabakhNamibiaNauruNepalNetherlandsNew ZealandNicaraguaNigerNigeriaNiueNorthern CyprusNorwayOmanPakistanPalauPalestinePanamaPapua New GuineaParaguayPeruPhilippinesPolandPortugalQatarRomaniaRussiaRwandaSÃ£o TomÃ© and PrÃ­ncipeSahrawi Arab Democratic RepublicSaint Kitts and NevisSaint LuciaSaint Vincent and the GrenadinesSamoaSan MarinoSaudi ArabiaSenegalSerbiaSeychellesSierra LeoneSingaporeSlovakiaSloveniaSolomon IslandsSomaliaSomalilandSouth AfricaSouth OssetiaSpainSri LankaSudanSurinameSwazilandSwedenSwitzerlandSyriaTaiwanTajikistanTanzaniaThailandTimor-Leste / East TimorTogoTongaTrinidad and TobagoTunisiaTurkeyTurkmenistanTuvaluUgandaUkraineUnited Arab EmiratesUnited KingdomUnited StatesUruguayUzbekistanVanuatuVatican CityVenezuelaVietnamYemenZambiaZimbabwe**I understand and agree that the information submitted in this form will be transmitted to, stored and processed by Grazitti Interactive, in accordance with their Privacy Policy.Submit\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+ \u001b[43m        \u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m            \u001b[49m\u001b[39m\n\u001b[31m+             Thanks for your interest!\u001b[39m\n\u001b[31m+ \u001b[43m            \u001b[49m\u001b[39m\n\u001b[31m+             Our team will get in touch with you shortly.\u001b[39m\n\u001b[31m+ \u001b[43m        \u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m      \u001b[49m\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+ \u001b[43m      \u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m      \u001b[49m\u001b[39m\n\u001b[31m+         Close\u001b[39m\n\u001b[31m+ \u001b[43m      \u001b[49m\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+ \u001b[43m    \u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m  \u001b[49m\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+ \u001b[43m    \u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m    \u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m      \u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m      \u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m      \u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m        \u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m      \u001b[49m\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+ \u001b[43m          \u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m      \u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m    \u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m  \u001b[49m\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+ By continuing to use our website, you consent to the use of cookies. Please refer our cookie policy for more details. Got it!Privacy & Cookies Policy\u001b[39m\n\u001b[31m+ \u001b[43m  \u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m\t\u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m\t\t  \u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m\t\t\t\u001b[49m\u001b[39m\n\u001b[31m+ \t\t\tClose\u001b[39m\n\u001b[31m+ \u001b[43m\t\t  \u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m\t\t  \u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m\t\t\t\u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m\t\u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m\t\t\u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m\t\t\t\u001b[49m\u001b[39m\n\u001b[31m+ \t\t\t\tPrivacy Overview\u001b[43m\t\t\t\t\u001b[49m\u001b[39m\n\u001b[31m+ \t\t\t\t\tThis website uses cookies to improve your experience while you navigate through the website. Out of these cookies, the cookies that are categorized as necessary are stored on your browser as they are essential for the working of basic functionalities...\u001b[39m\n\u001b[31m+ \u001b[43m\t\t\t\t\u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m\t\t\t\t\t\t\t\u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m\t\t\u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m\t\t\u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m\t\t\t\t\t\t\t\t\t\t\t\t\u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m\t\t\t\t\t\t\u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m\t\t\t\t\t\t\t\u001b[49m\u001b[39m\n\u001b[31m+ \t\t\t\t\t\t\t\tNecessary\u001b[43m\t\t\t\t\t\t\t\u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m\t\t\t\t\t\t\t\t\t\u001b[49m\u001b[39m\n\u001b[31m+ \t\t\t\t\t\t\t\t\tNecessary\u001b[39m\n\u001b[31m+ \u001b[43m\t\t\t\t\t\t\t\t\u001b[49m\u001b[39m\n\u001b[31m+ \t\t\t\t\t\t\t\tAlways Enabled\u001b[39m\n\u001b[31m+ \u001b[43m\t\t\t\t\t\t\t\t\t\t\t\t\t\u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m\t\t\t\t\t\t\u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m\t\t\t\t\t\t\t\u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m\t\t\t\t\t\t\t\t\u001b[49m\u001b[39m\n\u001b[31m+ \t\t\t\t\t\t\t\t\tNecessary cookies are absolutely essential for the website to function properly. This category only includes cookies that ensures basic functionalities and security features of the website. These cookies do not store any personal information.\u001b[43m\t\t\t\t\t\t\t\t\u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m\t\t\t\t\t\t\t\u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m\t\t\t\t\t\t\u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m\t\t\t\t\t\u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m\t\t\t\t\t\t\u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m\t\t\t\t\t\t\t\u001b[49m\u001b[39m\n\u001b[31m+ \t\t\t\t\t\t\t\tNon-necessary\u001b[43m\t\t\t\t\t\t\t\u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m\t\t\t\t\t\t\t\t\t\u001b[49m\u001b[39m\n\u001b[31m+ \t\t\t\t\t\t\t\t\tNon-necessary\u001b[39m\n\u001b[31m+ \u001b[43m\t\t\t\t\t\t\t\t\u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m\t\t\t\t\t\t\t\t\t\t\t\t\t\u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m\t\t\t\t\t\t\u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m\t\t\t\t\t\t\t\u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m\t\t\t\t\t\t\t\t\u001b[49m\u001b[39m\n\u001b[31m+ \t\t\t\t\t\t\t\t\tAny cookies that may not be particularly necessary for the website to function and is used specifically to collect user personal data via analytics, ads, other embedded contents are termed as non-necessary cookies. It is mandatory to procure user consent prior to running these cookies on your website.\u001b[43m\t\t\t\t\t\t\t\t\u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m\t\t\t\t\t\t\t\u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m\t\t\t\t\t\t\u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m\t\t\t\t\t\u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m\t\t\t\t\t\t\t\t\t\t\u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m\t\u001b[49m\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+ \u001b[43m\t\t  \u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m\t\t  \u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m\t\t\t\u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m\t\t\t\t\u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m\t\t\t\t\t\u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m\t\t\t\t\t\t\u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m\t\t\t\t\t\t\u001b[49m\u001b[39m\n\u001b[31m+ \t\t\t\t\t\t\t\t\t\t\t\t\t\t\tSAVE & ACCEPT\u001b[39m\n\u001b[31m+ \u001b[43m\t\t\t\t\t\t\t\t\t\t\t\t\t\u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m\t\t\t\t\t\t\u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m\t\t\t\t\t\u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m\t\t\t\t\u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m\t\t\t\u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m\t\t\u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m\t\u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m  \u001b[49m\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+ Notifications\u001b[39m\n\nCall log:\n\u001b[2m  - Expect \"toContainText\" locator('body') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for locator('body')\u001b[22m\n\u001b[2m    14 × locator resolved to <body class=\"wp-singular page-template-default page page-id-6 wp-custom-logo wp-theme-alteryx theme-alteryx kc-css-system woocommerce-cart woocommerce-page woocommerce-js no-sidebar woocommerce-active\">…</body>\u001b[22m\n\u001b[2m       - unexpected value \"\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\t\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\t\t\t\t\t\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\t\u001b[22m\n\u001b[2m\t\t\u001b[22m\n\u001b[2m\t\t\tLet Team Grazitti walk you through our Alteryx Connectors. Talk to an Expert!\t\t\u001b[22m\n\u001b[2m        \u001b[22m\n\u001b[2m            \u001b[22m\n\u001b[2m            \t                \u001b[22m\n\u001b[2m\t\t    \t\u001b[22m\n\u001b[2m\t\t        \t\u001b[22m\n\u001b[2m\t\t    \t\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\t\t    \tHome\u001b[22m\n\u001b[2mConnectors\u001b[22m\n\u001b[2m Resources\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\tBlog\u001b[22m\n\u001b[2m\tUse Cases\u001b[22m\n\u001b[2m\tVideos\u001b[22m\n\u001b[2m\tInfographics\u001b[22m\n\u001b[2m\tE-Books\u001b[22m\n\u001b[2m\tWebinar\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m Partner\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\tAlteryx Reseller\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2mHelp\u001b[22m\n\u001b[2mFAQ\u001b[22m\n\u001b[2mCart\u001b[22m\n\u001b[2m(Untitled)\u001b[22m\n\u001b[2mLogin\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\tSign In\u001b[22m\n\u001b[2m\tRegister\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m            \u001b[22m\n\u001b[2m        \u001b[22m\n\u001b[2m    \u001b[22m\n\u001b[2m\t\u001b[22m\n\u001b[2m\t\t\t\t\u001b[22m\n\u001b[2m\t\t\t\t\u001b[22m\n\u001b[2m\t\t\t\t\t\u001b[22m\n\u001b[2m\t\t\t\t\t\t\u001b[22m\n\u001b[2m\t\t\t\t\t        Connect Alteryx with more Platforms\u001b[22m\n\u001b[2m\t\t\t\t\t    \u001b[22m\n\u001b[2m\t\t\t\t\t    \u001b[22m\n\u001b[2m\t\t\t\t\t\u001b[22m\n\u001b[2m\t\t\t\t\u001b[22m\n\u001b[2m\t\t\t\u001b[22m\n\u001b[2m\t\t\t\u001b[22m\n\u001b[2m\t\t\u001b[22m\n\u001b[2m\t\t\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\t\u001b[22m\n\u001b[2m\t\tCart\t\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\t\u001b[22m\n\u001b[2m\t\u001b[22m\n\u001b[2m\t\t\u001b[22m\n\u001b[2m\t\u001b[22m\n\u001b[2m\t\tYour cart is currently empty.\t\u001b[22m\n\u001b[2m\t\u001b[22m\n\u001b[2m\t\t\u001b[22m\n\u001b[2m\t\t\tReturn to shop\t\t\u001b[22m\n\u001b[2m\t\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\t\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\t\u001b[22m\n\u001b[2m\t\t\u001b[22m\n\u001b[2m\t\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\t\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\t\u001b[22m\n\u001b[2m    \u001b[22m\n\u001b[2m        \u001b[22m\n\u001b[2m                            \u001b[22m\n\u001b[2m                \u001b[22m\n\u001b[2m    \u001b[22m\n\u001b[2m        Watch Grazitti's Alteryx Connectors in Action\u001b[22m\n\u001b[2m        Learn more by signing up for a personalized demo.\u001b[22m\n\u001b[2m    \u001b[22m\n\u001b[2m    \u001b[22m\n\u001b[2m        REQUEST A DEMOPlease wait for sometime, before applying for another trial.\u001b[22m\n\u001b[2m     \u001b[22m\n\u001b[2m    \u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m                      \u001b[22m\n\u001b[2m            \u001b[22m\n\u001b[2m            \t\u001b[22m\n\u001b[2m            \t\t\u001b[22m\n\u001b[2m    \t\t        \t© 2026 Grazitti Interactive. All rights reserved.\u001b[22m\n\u001b[2m    \t\t        \t\u001b[22m\n\u001b[2m    \t\t        \t\tSitemap\u001b[22m\n\u001b[2m    \t\t        \t\tPrivacy Policy\u001b[22m\n\u001b[2m    \t\t        \t\t EULA\u001b[22m\n\u001b[2m    \t\t        \t\t Terms and Conditions\u001b[22m\n\u001b[2m    \t\t        \t\u001b[22m\n\u001b[2m    \t            \u001b[22m\n\u001b[2m                \u001b[22m\n\u001b[2m            \u001b[22m\n\u001b[2m        \u001b[22m\n\u001b[2m        \u001b[22m\n\u001b[2m        \u001b[22m\n\u001b[2m\t\t\u001b[22m\n\u001b[2m\t\t\t\u001b[22m\n\u001b[2m\t\t\t\t\u001b[22m\n\u001b[2m\t\t\t\t\t\u001b[22m\n\u001b[2m\t\t\t\t\t\u001b[22m\n\u001b[2m                    \u001b[22m\n\u001b[2m                    \u001b[22m\n\u001b[2m                    \u001b[22m\n\u001b[2m                    \u001b[22m\n\u001b[2m\t\t\t\t\u001b[22m\n\u001b[2m\t\t\t\u001b[22m\n\u001b[2m\t\t\u001b[22m\n\u001b[2m    \u001b[22m\n\u001b[2m    \u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m    \u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m    \u001b[22m\n\u001b[2m        \u001b[22m\n\u001b[2m            \u001b[22m\n\u001b[2m                ×\u001b[22m\n\u001b[2m            \u001b[22m\n\u001b[2m            \u001b[22m\n\u001b[2m                \u001b[22m\n\u001b[2m                Thank you for requesting a demo!\u001b[22m\n\u001b[2m                \u001b[22m\n\u001b[2m                Our technical team will get in touch with you shortly.\u001b[22m\n\u001b[2m             \u001b[22m\n\u001b[2m        \u001b[22m\n\u001b[2m    \u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m    \u001b[22m\n\u001b[2m        \u001b[22m\n\u001b[2m            \u001b[22m\n\u001b[2m                \u001b[22m\n\u001b[2m                    \u001b[22m\n\u001b[2m                        ×\u001b[22m\n\u001b[2m                        Request A Demo\u001b[22m\n\u001b[2m                    \u001b[22m\n\u001b[2m                    *Name **Email Address **Job Title**Phone Number*Company Name **Industry*Select Industry*Agriculture Travel, Recreation and Leisure Telecommunications Hi-Tech Services Real Estate & Construction Manufacturing    Healthcare, Pharmaceuticals & Biotech BFSI Energy & Utilities Education Consumer Services Business Services Retail & Ecommerce Media & Entertainment Other *Country *Select...AbkhaziaAfghanistanAlbaniaAlgeriaAndorraAngolaAntigua and BarbudaArgentinaArmeniaAustraliaAustriaAzerbaijanBahamasBahrainBangladeshBarbadosBelarusBelgiumBelizeBeninBhutanBoliviaBosnia and HerzegovinaBotswanaBrazilBruneiBulgariaBurkina FasoBurmaBurundiCÃ´te d'IvoireCambodiaCameroonCanadaCape VerdeCentral African RepublicChadChileChinaColombiaComorosCongoCook IslandsCosta RicaCroatiaCubaCyprusCzech RepublicDenmarkDjiboutiDominicaDominican RepublicEast TimorEcuadorEgyptEl SalvadorEquatorial GuineaEritreaEstoniaEthiopiaFijiFinlandFranceGabonGambiaGeorgiaGermanyGhanaGreeceGrenadaGuatemalaGuineaGuinea-BissauGuyanaHaitiHondurasHungaryIcelandIndiaIndonesiaIranIraqIrelandIsraelItalyIvory CoastJamaicaJapanJordanKazakhstanKenyaKiribatiKorea, NorthKorea, SouthKosovoKuwaitKyrgyzstanLaosLatviaLebanonLesothoLiberiaLibyaLiechtensteinLithuaniaLuxembourgMacedoniaMadagascarMalawiMalaysiaMaldivesMaliMaltaMarshall IslandsMauritaniaMauritiusMexicoMicronesiaMoldovaMonacoMongoliaMontenegroMoroccoMozambiqueMyanmar / BurmaNagorno-KarabakhNamibiaNauruNepalNetherlandsNew ZealandNicaraguaNigerNigeriaNiueNorthern CyprusNorwayOmanPakistanPalauPalestinePanamaPapua New GuineaParaguayPeruPhilippinesPolandPortugalQatarRomaniaRussiaRwandaSÃ£o TomÃ© and PrÃ­ncipeSahrawi Arab Democratic RepublicSaint Kitts and NevisSaint LuciaSaint Vincent and the GrenadinesSamoaSan MarinoSaudi ArabiaSenegalSerbiaSeychellesSierra LeoneSingaporeSlovakiaSloveniaSolomon IslandsSomaliaSomalilandSouth AfricaSouth OssetiaSpainSri LankaSudanSurinameSwazilandSwedenSwitzerlandSyriaTaiwanTajikistanTanzaniaThailandTimor-Leste / East TimorTogoTongaTrinidad and TobagoTunisiaTurkeyTurkmenistanTuvaluUgandaUkraineUnited Arab EmiratesUnited KingdomUnited StatesUruguayUzbekistanVanuatuVatican CityVenezuelaVietnamYemenZambiaZimbabwe*Message*** Check here to indicate that you have read and agree to the terms of the End User License Agreement.**I understand and agree that the information submitted in this form will be transmitted to, stored and processed by Grazitti Interactive, in accordance with their Privacy Policy.Submit\u001b[22m\n\u001b[2m                    \u001b[22m\n\u001b[2m                \u001b[22m\n\u001b[2m            \u001b[22m\n\u001b[2m        \u001b[22m\n\u001b[2m    \u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m  \u001b[22m\n\u001b[2m    \u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m      \u001b[22m\n\u001b[2m      \u001b[22m\n\u001b[2m        Get In Touch\u001b[22m\n\u001b[2m        ×\u001b[22m\n\u001b[2m      \u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m      \u001b[22m\n\u001b[2m      \u001b[22m\n\u001b[2m        \u001b[22m\n\u001b[2m******Select Industry*Agriculture Travel, Recreation and Leisure Telecommunications Hi-Tech Services Real Estate & Construction Manufacturing    Healthcare, Pharmaceuticals & Biotech BFSI Energy & Utilities Education Consumer Services Business Services Retail & Ecommerce Media & Entertainment Other *Country*AbkhaziaAfghanistanAlbaniaAlgeriaAndorraAngolaAntigua and BarbudaArgentinaArmeniaAustraliaAustriaAzerbaijanBahamasBahrainBangladeshBarbadosBelarusBelgiumBelizeBeninBhutanBoliviaBosnia and HerzegovinaBotswanaBrazilBruneiBulgariaBurkina FasoBurmaBurundiCÃ´te d'IvoireCambodiaCameroonCanadaCape VerdeCentral African RepublicChadChileChinaColombiaComorosCongoCook IslandsCosta RicaCroatiaCubaCyprusCzech RepublicDenmarkDjiboutiDominicaDominican RepublicEast TimorEcuadorEgyptEl SalvadorEquatorial GuineaEritreaEstoniaEthiopiaFijiFinlandFranceGabonGambiaGeorgiaGermanyGhanaGreeceGrenadaGuatemalaGuineaGuinea-BissauGuyanaHaitiHondurasHungaryIcelandIndiaIndonesiaIranIraqIrelandIsraelItalyIvory CoastJamaicaJapanJordanKazakhstanKenyaKiribatiKorea, NorthKorea, SouthKosovoKuwaitKyrgyzstanLaosLatviaLebanonLesothoLiberiaLibyaLiechtensteinLithuaniaLuxembourgMacedoniaMadagascarMalawiMalaysiaMaldivesMaliMaltaMarshall IslandsMauritaniaMauritiusMexicoMicronesiaMoldovaMonacoMongoliaMontenegroMoroccoMozambiqueMyanmar / BurmaNagorno-KarabakhNamibiaNauruNepalNetherlandsNew ZealandNicaraguaNigerNigeriaNiueNorthern CyprusNorwayOmanPakistanPalauPalestinePanamaPapua New GuineaParaguayPeruPhilippinesPolandPortugalQatarRomaniaRussiaRwandaSÃ£o TomÃ© and PrÃ­ncipeSahrawi Arab Democratic RepublicSaint Kitts and NevisSaint LuciaSaint Vincent and the GrenadinesSamoaSan MarinoSaudi ArabiaSenegalSerbiaSeychellesSierra LeoneSingaporeSlovakiaSloveniaSolomon IslandsSomaliaSomalilandSouth AfricaSouth OssetiaSpainSri LankaSudanSurinameSwazilandSwedenSwitzerlandSyriaTaiwanTajikistanTanzaniaThailandTimor-Leste / East TimorTogoTongaTrinidad and TobagoTunisiaTurkeyTurkmenistanTuvaluUgandaUkraineUnited Arab EmiratesUnited KingdomUnited StatesUruguayUzbekistanVanuatuVatican CityVenezuelaVietnamYemenZambiaZimbabwe**I understand and agree that the information submitted in this form will be transmitted to, stored and processed by Grazitti Interactive, in accordance with their Privacy Policy.Submit\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m        \u001b[22m\n\u001b[2m            \u001b[22m\n\u001b[2m            Thanks for your interest!\u001b[22m\n\u001b[2m            \u001b[22m\n\u001b[2m            Our team will get in touch with you shortly.\u001b[22m\n\u001b[2m        \u001b[22m\n\u001b[2m      \u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m      \u001b[22m\n\u001b[2m      \u001b[22m\n\u001b[2m        Close\u001b[22m\n\u001b[2m      \u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m    \u001b[22m\n\u001b[2m  \u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m    \u001b[22m\n\u001b[2m    \u001b[22m\n\u001b[2m      \u001b[22m\n\u001b[2m      \u001b[22m\n\u001b[2m      \u001b[22m\n\u001b[2m        \u001b[22m\n\u001b[2m      \u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m          \u001b[22m\n\u001b[2m      \u001b[22m\n\u001b[2m    \u001b[22m\n\u001b[2m  \u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2mBy continuing to use our website, you consent to the use of cookies. Please refer our cookie policy for more details. Got it!Privacy & Cookies Policy\u001b[22m\n\u001b[2m  \u001b[22m\n\u001b[2m\t\u001b[22m\n\u001b[2m\t\t  \u001b[22m\n\u001b[2m\t\t\t\u001b[22m\n\u001b[2m\t\t\tClose\u001b[22m\n\u001b[2m\t\t  \u001b[22m\n\u001b[2m\t\t  \u001b[22m\n\u001b[2m\t\t\t\u001b[22m\n\u001b[2m\t\u001b[22m\n\u001b[2m\t\t\u001b[22m\n\u001b[2m\t\t\t\u001b[22m\n\u001b[2m\t\t\t\tPrivacy Overview\t\t\t\t\u001b[22m\n\u001b[2m\t\t\t\t\tThis website uses cookies to improve your experience while you navigate through the website. Out of these cookies, the cookies that are categorized as necessary are stored on your browser as they are essential for the working of basic functionalities...\u001b[22m\n\u001b[2m\t\t\t\t\u001b[22m\n\u001b[2m\t\t\t\t\t\t\t\u001b[22m\n\u001b[2m\t\t\u001b[22m\n\u001b[2m\t\t\u001b[22m\n\u001b[2m\t\t\t\t\t\t\t\t\t\t\t\t\u001b[22m\n\u001b[2m\t\t\t\t\t\t\u001b[22m\n\u001b[2m\t\t\t\t\t\t\t\u001b[22m\n\u001b[2m\t\t\t\t\t\t\t\tNecessary\t\t\t\t\t\t\t\u001b[22m\n\u001b[2m\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\u001b[22m\n\u001b[2m\t\t\t\t\t\t\t\t\t\u001b[22m\n\u001b[2m\t\t\t\t\t\t\t\t\tNecessary\u001b[22m\n\u001b[2m\t\t\t\t\t\t\t\t\u001b[22m\n\u001b[2m\t\t\t\t\t\t\t\tAlways Enabled\u001b[22m\n\u001b[2m\t\t\t\t\t\t\t\t\t\t\t\t\t\u001b[22m\n\u001b[2m\t\t\t\t\t\t\u001b[22m\n\u001b[2m\t\t\t\t\t\t\t\u001b[22m\n\u001b[2m\t\t\t\t\t\t\t\t\u001b[22m\n\u001b[2m\t\t\t\t\t\t\t\t\tNecessary cookies are absolutely essential for the website to function properly. This category only includes cookies that ensures basic functionalities and security features of the website. These cookies do not store any personal information.\t\t\t\t\t\t\t\t\u001b[22m\n\u001b[2m\t\t\t\t\t\t\t\u001b[22m\n\u001b[2m\t\t\t\t\t\t\u001b[22m\n\u001b[2m\t\t\t\t\t\u001b[22m\n\u001b[2m\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\u001b[22m\n\u001b[2m\t\t\t\t\t\t\u001b[22m\n\u001b[2m\t\t\t\t\t\t\t\u001b[22m\n\u001b[2m\t\t\t\t\t\t\t\tNon-necessary\t\t\t\t\t\t\t\u001b[22m\n\u001b[2m\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\u001b[22m\n\u001b[2m\t\t\t\t\t\t\t\t\t\u001b[22m\n\u001b[2m\t\t\t\t\t\t\t\t\tNon-necessary\u001b[22m\n\u001b[2m\t\t\t\t\t\t\t\t\u001b[22m\n\u001b[2m\t\t\t\t\t\t\t\t\t\t\t\t\t\u001b[22m\n\u001b[2m\t\t\t\t\t\t\u001b[22m\n\u001b[2m\t\t\t\t\t\t\t\u001b[22m\n\u001b[2m\t\t\t\t\t\t\t\t\u001b[22m\n\u001b[2m\t\t\t\t\t\t\t\t\tAny cookies that may not be particularly necessary for the website to function and is used specifically to collect user personal data via analytics, ads, other embedded contents are termed as non-necessary cookies. It is mandatory to procure user consent prior to running these cookies on your website.\t\t\t\t\t\t\t\t\u001b[22m\n\u001b[2m\t\t\t\t\t\t\t\u001b[22m\n\u001b[2m\t\t\t\t\t\t\u001b[22m\n\u001b[2m\t\t\t\t\t\u001b[22m\n\u001b[2m\t\t\t\t\t\t\t\t\t\t\u001b[22m\n\u001b[2m\t\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\t\t  \u001b[22m\n\u001b[2m\t\t  \u001b[22m\n\u001b[2m\t\t\t\u001b[22m\n\u001b[2m\t\t\t\t\u001b[22m\n\u001b[2m\t\t\t\t\t\u001b[22m\n\u001b[2m\t\t\t\t\t\t\u001b[22m\n\u001b[2m\t\t\t\t\t\t\u001b[22m\n\u001b[2m\t\t\t\t\t\t\t\t\t\t\t\t\t\t\tSAVE & ACCEPT\u001b[22m\n\u001b[2m\t\t\t\t\t\t\t\t\t\t\t\t\t\u001b[22m\n\u001b[2m\t\t\t\t\t\t\u001b[22m\n\u001b[2m\t\t\t\t\t\u001b[22m\n\u001b[2m\t\t\t\t\u001b[22m\n\u001b[2m\t\t\t\u001b[22m\n\u001b[2m\t\t\u001b[22m\n\u001b[2m\t\u001b[22m\n\u001b[2m  \u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2mNotifications\"\u001b[22m\n",
+                        "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoContainText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator: locator('body')\nTimeout: 5000ms\n\u001b[32m- Expected substring  -   1\u001b[39m\n\u001b[31m+ Received string     + 383\u001b[39m\n\n\u001b[32m- Custom Connector\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+ \u001b[43m\t\u001b[49m\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+ \u001b[43m\t\t\t\t\t\u001b[49m\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+ \u001b[43m\t\u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m\t\t\u001b[49m\u001b[39m\n\u001b[31m+ \t\t\tLet Team Grazitti walk you through our Alteryx Connectors. Talk to an Expert!\u001b[43m\t\t\u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m        \u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m            \u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m            \t                \u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m\t\t    \t\u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m\t\t        \t\u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m\t\t    \t\u001b[49m\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+ \t\t    \tHome\u001b[39m\n\u001b[31m+ Connectors\u001b[39m\n\u001b[31m+  Resources\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+ \tBlog\u001b[39m\n\u001b[31m+ \tUse Cases\u001b[39m\n\u001b[31m+ \tVideos\u001b[39m\n\u001b[31m+ \tInfographics\u001b[39m\n\u001b[31m+ \tE-Books\u001b[39m\n\u001b[31m+ \tWebinar\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+  Partner\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+ \tAlteryx Reseller\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+ Help\u001b[39m\n\u001b[31m+ FAQ\u001b[39m\n\u001b[31m+ Cart\u001b[39m\n\u001b[31m+ (Untitled)\u001b[39m\n\u001b[31m+ Login\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+ \tSign In\u001b[39m\n\u001b[31m+ \tRegister\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+ \u001b[43m            \u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m        \u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m    \u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m\t\u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m\t\t\t\t\u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m\t\t\t\t\u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m\t\t\t\t\t\u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m\t\t\t\t\t\t\u001b[49m\u001b[39m\n\u001b[31m+ \t\t\t\t\t        Connect Alteryx with more Platforms\u001b[39m\n\u001b[31m+ \u001b[43m\t\t\t\t\t    \u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m\t\t\t\t\t    \u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m\t\t\t\t\t\u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m\t\t\t\t\u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m\t\t\t\u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m\t\t\t\u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m\t\t\u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m\t\t\u001b[49m\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+ \u001b[43m\t\u001b[49m\u001b[39m\n\u001b[31m+ \t\tCart\u001b[43m\t\u001b[49m\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+ \u001b[43m\t\u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m\t\u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m\t\t\u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m\t\u001b[49m\u001b[39m\n\u001b[31m+ \t\tYour cart is currently empty.\u001b[43m\t\u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m\t\u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m\t\t\u001b[49m\u001b[39m\n\u001b[31m+ \t\t\tReturn to shop\u001b[43m\t\t\u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m\t\u001b[49m\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+ \u001b[43m\t\u001b[49m\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+ \u001b[43m\t\u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m\t\t\u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m\t\u001b[49m\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+ \u001b[43m\t\u001b[49m\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+ \u001b[43m\t\u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m    \u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m        \u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m                            \u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m                \u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m    \u001b[49m\u001b[39m\n\u001b[31m+         Watch Grazitti's Alteryx Connectors in Action\u001b[39m\n\u001b[31m+         Learn more by signing up for a personalized demo.\u001b[39m\n\u001b[31m+ \u001b[43m    \u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m    \u001b[49m\u001b[39m\n\u001b[31m+         REQUEST A DEMOPlease wait for sometime, before applying for another trial.\u001b[39m\n\u001b[31m+ \u001b[43m     \u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m    \u001b[49m\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+ \u001b[43m                      \u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m            \u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m            \t\u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m            \t\t\u001b[49m\u001b[39m\n\u001b[31m+     \t\t        \t© 2026 Grazitti Interactive. All rights reserved.\u001b[39m\n\u001b[31m+ \u001b[43m    \t\t        \t\u001b[49m\u001b[39m\n\u001b[31m+     \t\t        \t\tSitemap\u001b[39m\n\u001b[31m+     \t\t        \t\tPrivacy Policy\u001b[39m\n\u001b[31m+     \t\t        \t\t EULA\u001b[39m\n\u001b[31m+     \t\t        \t\t Terms and Conditions\u001b[39m\n\u001b[31m+ \u001b[43m    \t\t        \t\u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m    \t            \u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m                \u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m            \u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m        \u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m        \u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m        \u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m\t\t\u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m\t\t\t\u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m\t\t\t\t\u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m\t\t\t\t\t\u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m\t\t\t\t\t\u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m                    \u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m                    \u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m                    \u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m                    \u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m\t\t\t\t\u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m\t\t\t\u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m\t\t\u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m    \u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m    \u001b[49m\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+ \u001b[43m    \u001b[49m\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+ \u001b[43m    \u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m        \u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m            \u001b[49m\u001b[39m\n\u001b[31m+                 ×\u001b[39m\n\u001b[31m+ \u001b[43m            \u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m            \u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m                \u001b[49m\u001b[39m\n\u001b[31m+                 Thank you for requesting a demo!\u001b[39m\n\u001b[31m+ \u001b[43m                \u001b[49m\u001b[39m\n\u001b[31m+                 Our technical team will get in touch with you shortly.\u001b[39m\n\u001b[31m+ \u001b[43m             \u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m        \u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m    \u001b[49m\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+ \u001b[43m    \u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m        \u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m            \u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m                \u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m                    \u001b[49m\u001b[39m\n\u001b[31m+                         ×\u001b[39m\n\u001b[31m+                         Request A Demo\u001b[39m\n\u001b[31m+ \u001b[43m                    \u001b[49m\u001b[39m\n\u001b[31m+                     *Name **Email Address **Job Title**Phone Number*Company Name **Industry*Select Industry*Agriculture Travel, Recreation and Leisure Telecommunications Hi-Tech Services Real Estate & Construction Manufacturing    Healthcare, Pharmaceuticals & Biotech BFSI Energy & Utilities Education Consumer Services Business Services Retail & Ecommerce Media & Entertainment Other *Country *Select...AbkhaziaAfghanistanAlbaniaAlgeriaAndorraAngolaAntigua and BarbudaArgentinaArmeniaAustraliaAustriaAzerbaijanBahamasBahrainBangladeshBarbadosBelarusBelgiumBelizeBeninBhutanBoliviaBosnia and HerzegovinaBotswanaBrazilBruneiBulgariaBurkina FasoBurmaBurundiCÃ´te d'IvoireCambodiaCameroonCanadaCape VerdeCentral African RepublicChadChileChinaColombiaComorosCongoCook IslandsCosta RicaCroatiaCubaCyprusCzech RepublicDenmarkDjiboutiDominicaDominican RepublicEast TimorEcuadorEgyptEl SalvadorEquatorial GuineaEritreaEstoniaEthiopiaFijiFinlandFranceGabonGambiaGeorgiaGermanyGhanaGreeceGrenadaGuatemalaGuineaGuinea-BissauGuyanaHaitiHondurasHungaryIcelandIndiaIndonesiaIranIraqIrelandIsraelItalyIvory CoastJamaicaJapanJordanKazakhstanKenyaKiribatiKorea, NorthKorea, SouthKosovoKuwaitKyrgyzstanLaosLatviaLebanonLesothoLiberiaLibyaLiechtensteinLithuaniaLuxembourgMacedoniaMadagascarMalawiMalaysiaMaldivesMaliMaltaMarshall IslandsMauritaniaMauritiusMexicoMicronesiaMoldovaMonacoMongoliaMontenegroMoroccoMozambiqueMyanmar / BurmaNagorno-KarabakhNamibiaNauruNepalNetherlandsNew ZealandNicaraguaNigerNigeriaNiueNorthern CyprusNorwayOmanPakistanPalauPalestinePanamaPapua New GuineaParaguayPeruPhilippinesPolandPortugalQatarRomaniaRussiaRwandaSÃ£o TomÃ© and PrÃ­ncipeSahrawi Arab Democratic RepublicSaint Kitts and NevisSaint LuciaSaint Vincent and the GrenadinesSamoaSan MarinoSaudi ArabiaSenegalSerbiaSeychellesSierra LeoneSingaporeSlovakiaSloveniaSolomon IslandsSomaliaSomalilandSouth AfricaSouth OssetiaSpainSri LankaSudanSurinameSwazilandSwedenSwitzerlandSyriaTaiwanTajikistanTanzaniaThailandTimor-Leste / East TimorTogoTongaTrinidad and TobagoTunisiaTurkeyTurkmenistanTuvaluUgandaUkraineUnited Arab EmiratesUnited KingdomUnited StatesUruguayUzbekistanVanuatuVatican CityVenezuelaVietnamYemenZambiaZimbabwe*Message*** Check here to indicate that you have read and agree to the terms of the End User License Agreement.**I understand and agree that the information submitted in this form will be transmitted to, stored and processed by Grazitti Interactive, in accordance with their Privacy Policy.Submit\u001b[39m\n\u001b[31m+ \u001b[43m                    \u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m                \u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m            \u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m        \u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m    \u001b[49m\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+ \u001b[43m  \u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m    \u001b[49m\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+ \u001b[43m      \u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m      \u001b[49m\u001b[39m\n\u001b[31m+         Get In Touch\u001b[39m\n\u001b[31m+         ×\u001b[39m\n\u001b[31m+ \u001b[43m      \u001b[49m\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+ \u001b[43m      \u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m      \u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m        \u001b[49m\u001b[39m\n\u001b[31m+ ******Select Industry*Agriculture Travel, Recreation and Leisure Telecommunications Hi-Tech Services Real Estate & Construction Manufacturing    Healthcare, Pharmaceuticals & Biotech BFSI Energy & Utilities Education Consumer Services Business Services Retail & Ecommerce Media & Entertainment Other *Country*AbkhaziaAfghanistanAlbaniaAlgeriaAndorraAngolaAntigua and BarbudaArgentinaArmeniaAustraliaAustriaAzerbaijanBahamasBahrainBangladeshBarbadosBelarusBelgiumBelizeBeninBhutanBoliviaBosnia and HerzegovinaBotswanaBrazilBruneiBulgariaBurkina FasoBurmaBurundiCÃ´te d'IvoireCambodiaCameroonCanadaCape VerdeCentral African RepublicChadChileChinaColombiaComorosCongoCook IslandsCosta RicaCroatiaCubaCyprusCzech RepublicDenmarkDjiboutiDominicaDominican RepublicEast TimorEcuadorEgyptEl SalvadorEquatorial GuineaEritreaEstoniaEthiopiaFijiFinlandFranceGabonGambiaGeorgiaGermanyGhanaGreeceGrenadaGuatemalaGuineaGuinea-BissauGuyanaHaitiHondurasHungaryIcelandIndiaIndonesiaIranIraqIrelandIsraelItalyIvory CoastJamaicaJapanJordanKazakhstanKenyaKiribatiKorea, NorthKorea, SouthKosovoKuwaitKyrgyzstanLaosLatviaLebanonLesothoLiberiaLibyaLiechtensteinLithuaniaLuxembourgMacedoniaMadagascarMalawiMalaysiaMaldivesMaliMaltaMarshall IslandsMauritaniaMauritiusMexicoMicronesiaMoldovaMonacoMongoliaMontenegroMoroccoMozambiqueMyanmar / BurmaNagorno-KarabakhNamibiaNauruNepalNetherlandsNew ZealandNicaraguaNigerNigeriaNiueNorthern CyprusNorwayOmanPakistanPalauPalestinePanamaPapua New GuineaParaguayPeruPhilippinesPolandPortugalQatarRomaniaRussiaRwandaSÃ£o TomÃ© and PrÃ­ncipeSahrawi Arab Democratic RepublicSaint Kitts and NevisSaint LuciaSaint Vincent and the GrenadinesSamoaSan MarinoSaudi ArabiaSenegalSerbiaSeychellesSierra LeoneSingaporeSlovakiaSloveniaSolomon IslandsSomaliaSomalilandSouth AfricaSouth OssetiaSpainSri LankaSudanSurinameSwazilandSwedenSwitzerlandSyriaTaiwanTajikistanTanzaniaThailandTimor-Leste / East TimorTogoTongaTrinidad and TobagoTunisiaTurkeyTurkmenistanTuvaluUgandaUkraineUnited Arab EmiratesUnited KingdomUnited StatesUruguayUzbekistanVanuatuVatican CityVenezuelaVietnamYemenZambiaZimbabwe**I understand and agree that the information submitted in this form will be transmitted to, stored and processed by Grazitti Interactive, in accordance with their Privacy Policy.Submit\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+ \u001b[43m        \u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m            \u001b[49m\u001b[39m\n\u001b[31m+             Thanks for your interest!\u001b[39m\n\u001b[31m+ \u001b[43m            \u001b[49m\u001b[39m\n\u001b[31m+             Our team will get in touch with you shortly.\u001b[39m\n\u001b[31m+ \u001b[43m        \u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m      \u001b[49m\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+ \u001b[43m      \u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m      \u001b[49m\u001b[39m\n\u001b[31m+         Close\u001b[39m\n\u001b[31m+ \u001b[43m      \u001b[49m\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+ \u001b[43m    \u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m  \u001b[49m\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+ \u001b[43m    \u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m    \u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m      \u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m      \u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m      \u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m        \u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m      \u001b[49m\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+ \u001b[43m          \u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m      \u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m    \u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m  \u001b[49m\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+ By continuing to use our website, you consent to the use of cookies. Please refer our cookie policy for more details. Got it!Privacy & Cookies Policy\u001b[39m\n\u001b[31m+ \u001b[43m  \u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m\t\u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m\t\t  \u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m\t\t\t\u001b[49m\u001b[39m\n\u001b[31m+ \t\t\tClose\u001b[39m\n\u001b[31m+ \u001b[43m\t\t  \u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m\t\t  \u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m\t\t\t\u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m\t\u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m\t\t\u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m\t\t\t\u001b[49m\u001b[39m\n\u001b[31m+ \t\t\t\tPrivacy Overview\u001b[43m\t\t\t\t\u001b[49m\u001b[39m\n\u001b[31m+ \t\t\t\t\tThis website uses cookies to improve your experience while you navigate through the website. Out of these cookies, the cookies that are categorized as necessary are stored on your browser as they are essential for the working of basic functionalities...\u001b[39m\n\u001b[31m+ \u001b[43m\t\t\t\t\u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m\t\t\t\t\t\t\t\u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m\t\t\u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m\t\t\u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m\t\t\t\t\t\t\t\t\t\t\t\t\u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m\t\t\t\t\t\t\u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m\t\t\t\t\t\t\t\u001b[49m\u001b[39m\n\u001b[31m+ \t\t\t\t\t\t\t\tNecessary\u001b[43m\t\t\t\t\t\t\t\u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m\t\t\t\t\t\t\t\t\t\u001b[49m\u001b[39m\n\u001b[31m+ \t\t\t\t\t\t\t\t\tNecessary\u001b[39m\n\u001b[31m+ \u001b[43m\t\t\t\t\t\t\t\t\u001b[49m\u001b[39m\n\u001b[31m+ \t\t\t\t\t\t\t\tAlways Enabled\u001b[39m\n\u001b[31m+ \u001b[43m\t\t\t\t\t\t\t\t\t\t\t\t\t\u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m\t\t\t\t\t\t\u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m\t\t\t\t\t\t\t\u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m\t\t\t\t\t\t\t\t\u001b[49m\u001b[39m\n\u001b[31m+ \t\t\t\t\t\t\t\t\tNecessary cookies are absolutely essential for the website to function properly. This category only includes cookies that ensures basic functionalities and security features of the website. These cookies do not store any personal information.\u001b[43m\t\t\t\t\t\t\t\t\u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m\t\t\t\t\t\t\t\u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m\t\t\t\t\t\t\u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m\t\t\t\t\t\u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m\t\t\t\t\t\t\u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m\t\t\t\t\t\t\t\u001b[49m\u001b[39m\n\u001b[31m+ \t\t\t\t\t\t\t\tNon-necessary\u001b[43m\t\t\t\t\t\t\t\u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m\t\t\t\t\t\t\t\t\t\u001b[49m\u001b[39m\n\u001b[31m+ \t\t\t\t\t\t\t\t\tNon-necessary\u001b[39m\n\u001b[31m+ \u001b[43m\t\t\t\t\t\t\t\t\u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m\t\t\t\t\t\t\t\t\t\t\t\t\t\u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m\t\t\t\t\t\t\u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m\t\t\t\t\t\t\t\u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m\t\t\t\t\t\t\t\t\u001b[49m\u001b[39m\n\u001b[31m+ \t\t\t\t\t\t\t\t\tAny cookies that may not be particularly necessary for the website to function and is used specifically to collect user personal data via analytics, ads, other embedded contents are termed as non-necessary cookies. It is mandatory to procure user consent prior to running these cookies on your website.\u001b[43m\t\t\t\t\t\t\t\t\u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m\t\t\t\t\t\t\t\u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m\t\t\t\t\t\t\u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m\t\t\t\t\t\u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m\t\t\t\t\t\t\t\t\t\t\u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m\t\u001b[49m\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+ \u001b[43m\t\t  \u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m\t\t  \u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m\t\t\t\u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m\t\t\t\t\u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m\t\t\t\t\t\u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m\t\t\t\t\t\t\u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m\t\t\t\t\t\t\u001b[49m\u001b[39m\n\u001b[31m+ \t\t\t\t\t\t\t\t\t\t\t\t\t\t\tSAVE & ACCEPT\u001b[39m\n\u001b[31m+ \u001b[43m\t\t\t\t\t\t\t\t\t\t\t\t\t\u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m\t\t\t\t\t\t\u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m\t\t\t\t\t\u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m\t\t\t\t\u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m\t\t\t\u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m\t\t\u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m\t\u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m  \u001b[49m\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+ Notifications\u001b[39m\n\nCall log:\n\u001b[2m  - Expect \"toContainText\" locator('body') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for locator('body')\u001b[22m\n\u001b[2m    14 × locator resolved to <body class=\"wp-singular page-template-default page page-id-6 wp-custom-logo wp-theme-alteryx theme-alteryx kc-css-system woocommerce-cart woocommerce-page woocommerce-js no-sidebar woocommerce-active\">…</body>\u001b[22m\n\u001b[2m       - unexpected value \"\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\t\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\t\t\t\t\t\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\t\u001b[22m\n\u001b[2m\t\t\u001b[22m\n\u001b[2m\t\t\tLet Team Grazitti walk you through our Alteryx Connectors. Talk to an Expert!\t\t\u001b[22m\n\u001b[2m        \u001b[22m\n\u001b[2m            \u001b[22m\n\u001b[2m            \t                \u001b[22m\n\u001b[2m\t\t    \t\u001b[22m\n\u001b[2m\t\t        \t\u001b[22m\n\u001b[2m\t\t    \t\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\t\t    \tHome\u001b[22m\n\u001b[2mConnectors\u001b[22m\n\u001b[2m Resources\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\tBlog\u001b[22m\n\u001b[2m\tUse Cases\u001b[22m\n\u001b[2m\tVideos\u001b[22m\n\u001b[2m\tInfographics\u001b[22m\n\u001b[2m\tE-Books\u001b[22m\n\u001b[2m\tWebinar\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m Partner\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\tAlteryx Reseller\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2mHelp\u001b[22m\n\u001b[2mFAQ\u001b[22m\n\u001b[2mCart\u001b[22m\n\u001b[2m(Untitled)\u001b[22m\n\u001b[2mLogin\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\tSign In\u001b[22m\n\u001b[2m\tRegister\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m            \u001b[22m\n\u001b[2m        \u001b[22m\n\u001b[2m    \u001b[22m\n\u001b[2m\t\u001b[22m\n\u001b[2m\t\t\t\t\u001b[22m\n\u001b[2m\t\t\t\t\u001b[22m\n\u001b[2m\t\t\t\t\t\u001b[22m\n\u001b[2m\t\t\t\t\t\t\u001b[22m\n\u001b[2m\t\t\t\t\t        Connect Alteryx with more Platforms\u001b[22m\n\u001b[2m\t\t\t\t\t    \u001b[22m\n\u001b[2m\t\t\t\t\t    \u001b[22m\n\u001b[2m\t\t\t\t\t\u001b[22m\n\u001b[2m\t\t\t\t\u001b[22m\n\u001b[2m\t\t\t\u001b[22m\n\u001b[2m\t\t\t\u001b[22m\n\u001b[2m\t\t\u001b[22m\n\u001b[2m\t\t\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\t\u001b[22m\n\u001b[2m\t\tCart\t\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\t\u001b[22m\n\u001b[2m\t\u001b[22m\n\u001b[2m\t\t\u001b[22m\n\u001b[2m\t\u001b[22m\n\u001b[2m\t\tYour cart is currently empty.\t\u001b[22m\n\u001b[2m\t\u001b[22m\n\u001b[2m\t\t\u001b[22m\n\u001b[2m\t\t\tReturn to shop\t\t\u001b[22m\n\u001b[2m\t\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\t\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\t\u001b[22m\n\u001b[2m\t\t\u001b[22m\n\u001b[2m\t\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\t\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\t\u001b[22m\n\u001b[2m    \u001b[22m\n\u001b[2m        \u001b[22m\n\u001b[2m                            \u001b[22m\n\u001b[2m                \u001b[22m\n\u001b[2m    \u001b[22m\n\u001b[2m        Watch Grazitti's Alteryx Connectors in Action\u001b[22m\n\u001b[2m        Learn more by signing up for a personalized demo.\u001b[22m\n\u001b[2m    \u001b[22m\n\u001b[2m    \u001b[22m\n\u001b[2m        REQUEST A DEMOPlease wait for sometime, before applying for another trial.\u001b[22m\n\u001b[2m     \u001b[22m\n\u001b[2m    \u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m                      \u001b[22m\n\u001b[2m            \u001b[22m\n\u001b[2m            \t\u001b[22m\n\u001b[2m            \t\t\u001b[22m\n\u001b[2m    \t\t        \t© 2026 Grazitti Interactive. All rights reserved.\u001b[22m\n\u001b[2m    \t\t        \t\u001b[22m\n\u001b[2m    \t\t        \t\tSitemap\u001b[22m\n\u001b[2m    \t\t        \t\tPrivacy Policy\u001b[22m\n\u001b[2m    \t\t        \t\t EULA\u001b[22m\n\u001b[2m    \t\t        \t\t Terms and Conditions\u001b[22m\n\u001b[2m    \t\t        \t\u001b[22m\n\u001b[2m    \t            \u001b[22m\n\u001b[2m                \u001b[22m\n\u001b[2m            \u001b[22m\n\u001b[2m        \u001b[22m\n\u001b[2m        \u001b[22m\n\u001b[2m        \u001b[22m\n\u001b[2m\t\t\u001b[22m\n\u001b[2m\t\t\t\u001b[22m\n\u001b[2m\t\t\t\t\u001b[22m\n\u001b[2m\t\t\t\t\t\u001b[22m\n\u001b[2m\t\t\t\t\t\u001b[22m\n\u001b[2m                    \u001b[22m\n\u001b[2m                    \u001b[22m\n\u001b[2m                    \u001b[22m\n\u001b[2m                    \u001b[22m\n\u001b[2m\t\t\t\t\u001b[22m\n\u001b[2m\t\t\t\u001b[22m\n\u001b[2m\t\t\u001b[22m\n\u001b[2m    \u001b[22m\n\u001b[2m    \u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m    \u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m    \u001b[22m\n\u001b[2m        \u001b[22m\n\u001b[2m            \u001b[22m\n\u001b[2m                ×\u001b[22m\n\u001b[2m            \u001b[22m\n\u001b[2m            \u001b[22m\n\u001b[2m                \u001b[22m\n\u001b[2m                Thank you for requesting a demo!\u001b[22m\n\u001b[2m                \u001b[22m\n\u001b[2m                Our technical team will get in touch with you shortly.\u001b[22m\n\u001b[2m             \u001b[22m\n\u001b[2m        \u001b[22m\n\u001b[2m    \u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m    \u001b[22m\n\u001b[2m        \u001b[22m\n\u001b[2m            \u001b[22m\n\u001b[2m                \u001b[22m\n\u001b[2m                    \u001b[22m\n\u001b[2m                        ×\u001b[22m\n\u001b[2m                        Request A Demo\u001b[22m\n\u001b[2m                    \u001b[22m\n\u001b[2m                    *Name **Email Address **Job Title**Phone Number*Company Name **Industry*Select Industry*Agriculture Travel, Recreation and Leisure Telecommunications Hi-Tech Services Real Estate & Construction Manufacturing    Healthcare, Pharmaceuticals & Biotech BFSI Energy & Utilities Education Consumer Services Business Services Retail & Ecommerce Media & Entertainment Other *Country *Select...AbkhaziaAfghanistanAlbaniaAlgeriaAndorraAngolaAntigua and BarbudaArgentinaArmeniaAustraliaAustriaAzerbaijanBahamasBahrainBangladeshBarbadosBelarusBelgiumBelizeBeninBhutanBoliviaBosnia and HerzegovinaBotswanaBrazilBruneiBulgariaBurkina FasoBurmaBurundiCÃ´te d'IvoireCambodiaCameroonCanadaCape VerdeCentral African RepublicChadChileChinaColombiaComorosCongoCook IslandsCosta RicaCroatiaCubaCyprusCzech RepublicDenmarkDjiboutiDominicaDominican RepublicEast TimorEcuadorEgyptEl SalvadorEquatorial GuineaEritreaEstoniaEthiopiaFijiFinlandFranceGabonGambiaGeorgiaGermanyGhanaGreeceGrenadaGuatemalaGuineaGuinea-BissauGuyanaHaitiHondurasHungaryIcelandIndiaIndonesiaIranIraqIrelandIsraelItalyIvory CoastJamaicaJapanJordanKazakhstanKenyaKiribatiKorea, NorthKorea, SouthKosovoKuwaitKyrgyzstanLaosLatviaLebanonLesothoLiberiaLibyaLiechtensteinLithuaniaLuxembourgMacedoniaMadagascarMalawiMalaysiaMaldivesMaliMaltaMarshall IslandsMauritaniaMauritiusMexicoMicronesiaMoldovaMonacoMongoliaMontenegroMoroccoMozambiqueMyanmar / BurmaNagorno-KarabakhNamibiaNauruNepalNetherlandsNew ZealandNicaraguaNigerNigeriaNiueNorthern CyprusNorwayOmanPakistanPalauPalestinePanamaPapua New GuineaParaguayPeruPhilippinesPolandPortugalQatarRomaniaRussiaRwandaSÃ£o TomÃ© and PrÃ­ncipeSahrawi Arab Democratic RepublicSaint Kitts and NevisSaint LuciaSaint Vincent and the GrenadinesSamoaSan MarinoSaudi ArabiaSenegalSerbiaSeychellesSierra LeoneSingaporeSlovakiaSloveniaSolomon IslandsSomaliaSomalilandSouth AfricaSouth OssetiaSpainSri LankaSudanSurinameSwazilandSwedenSwitzerlandSyriaTaiwanTajikistanTanzaniaThailandTimor-Leste / East TimorTogoTongaTrinidad and TobagoTunisiaTurkeyTurkmenistanTuvaluUgandaUkraineUnited Arab EmiratesUnited KingdomUnited StatesUruguayUzbekistanVanuatuVatican CityVenezuelaVietnamYemenZambiaZimbabwe*Message*** Check here to indicate that you have read and agree to the terms of the End User License Agreement.**I understand and agree that the information submitted in this form will be transmitted to, stored and processed by Grazitti Interactive, in accordance with their Privacy Policy.Submit\u001b[22m\n\u001b[2m                    \u001b[22m\n\u001b[2m                \u001b[22m\n\u001b[2m            \u001b[22m\n\u001b[2m        \u001b[22m\n\u001b[2m    \u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m  \u001b[22m\n\u001b[2m    \u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m      \u001b[22m\n\u001b[2m      \u001b[22m\n\u001b[2m        Get In Touch\u001b[22m\n\u001b[2m        ×\u001b[22m\n\u001b[2m      \u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m      \u001b[22m\n\u001b[2m      \u001b[22m\n\u001b[2m        \u001b[22m\n\u001b[2m******Select Industry*Agriculture Travel, Recreation and Leisure Telecommunications Hi-Tech Services Real Estate & Construction Manufacturing    Healthcare, Pharmaceuticals & Biotech BFSI Energy & Utilities Education Consumer Services Business Services Retail & Ecommerce Media & Entertainment Other *Country*AbkhaziaAfghanistanAlbaniaAlgeriaAndorraAngolaAntigua and BarbudaArgentinaArmeniaAustraliaAustriaAzerbaijanBahamasBahrainBangladeshBarbadosBelarusBelgiumBelizeBeninBhutanBoliviaBosnia and HerzegovinaBotswanaBrazilBruneiBulgariaBurkina FasoBurmaBurundiCÃ´te d'IvoireCambodiaCameroonCanadaCape VerdeCentral African RepublicChadChileChinaColombiaComorosCongoCook IslandsCosta RicaCroatiaCubaCyprusCzech RepublicDenmarkDjiboutiDominicaDominican RepublicEast TimorEcuadorEgyptEl SalvadorEquatorial GuineaEritreaEstoniaEthiopiaFijiFinlandFranceGabonGambiaGeorgiaGermanyGhanaGreeceGrenadaGuatemalaGuineaGuinea-BissauGuyanaHaitiHondurasHungaryIcelandIndiaIndonesiaIranIraqIrelandIsraelItalyIvory CoastJamaicaJapanJordanKazakhstanKenyaKiribatiKorea, NorthKorea, SouthKosovoKuwaitKyrgyzstanLaosLatviaLebanonLesothoLiberiaLibyaLiechtensteinLithuaniaLuxembourgMacedoniaMadagascarMalawiMalaysiaMaldivesMaliMaltaMarshall IslandsMauritaniaMauritiusMexicoMicronesiaMoldovaMonacoMongoliaMontenegroMoroccoMozambiqueMyanmar / BurmaNagorno-KarabakhNamibiaNauruNepalNetherlandsNew ZealandNicaraguaNigerNigeriaNiueNorthern CyprusNorwayOmanPakistanPalauPalestinePanamaPapua New GuineaParaguayPeruPhilippinesPolandPortugalQatarRomaniaRussiaRwandaSÃ£o TomÃ© and PrÃ­ncipeSahrawi Arab Democratic RepublicSaint Kitts and NevisSaint LuciaSaint Vincent and the GrenadinesSamoaSan MarinoSaudi ArabiaSenegalSerbiaSeychellesSierra LeoneSingaporeSlovakiaSloveniaSolomon IslandsSomaliaSomalilandSouth AfricaSouth OssetiaSpainSri LankaSudanSurinameSwazilandSwedenSwitzerlandSyriaTaiwanTajikistanTanzaniaThailandTimor-Leste / East TimorTogoTongaTrinidad and TobagoTunisiaTurkeyTurkmenistanTuvaluUgandaUkraineUnited Arab EmiratesUnited KingdomUnited StatesUruguayUzbekistanVanuatuVatican CityVenezuelaVietnamYemenZambiaZimbabwe**I understand and agree that the information submitted in this form will be transmitted to, stored and processed by Grazitti Interactive, in accordance with their Privacy Policy.Submit\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m        \u001b[22m\n\u001b[2m            \u001b[22m\n\u001b[2m            Thanks for your interest!\u001b[22m\n\u001b[2m            \u001b[22m\n\u001b[2m            Our team will get in touch with you shortly.\u001b[22m\n\u001b[2m        \u001b[22m\n\u001b[2m      \u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m      \u001b[22m\n\u001b[2m      \u001b[22m\n\u001b[2m        Close\u001b[22m\n\u001b[2m      \u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m    \u001b[22m\n\u001b[2m  \u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m    \u001b[22m\n\u001b[2m    \u001b[22m\n\u001b[2m      \u001b[22m\n\u001b[2m      \u001b[22m\n\u001b[2m      \u001b[22m\n\u001b[2m        \u001b[22m\n\u001b[2m      \u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m          \u001b[22m\n\u001b[2m      \u001b[22m\n\u001b[2m    \u001b[22m\n\u001b[2m  \u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2mBy continuing to use our website, you consent to the use of cookies. Please refer our cookie policy for more details. Got it!Privacy & Cookies Policy\u001b[22m\n\u001b[2m  \u001b[22m\n\u001b[2m\t\u001b[22m\n\u001b[2m\t\t  \u001b[22m\n\u001b[2m\t\t\t\u001b[22m\n\u001b[2m\t\t\tClose\u001b[22m\n\u001b[2m\t\t  \u001b[22m\n\u001b[2m\t\t  \u001b[22m\n\u001b[2m\t\t\t\u001b[22m\n\u001b[2m\t\u001b[22m\n\u001b[2m\t\t\u001b[22m\n\u001b[2m\t\t\t\u001b[22m\n\u001b[2m\t\t\t\tPrivacy Overview\t\t\t\t\u001b[22m\n\u001b[2m\t\t\t\t\tThis website uses cookies to improve your experience while you navigate through the website. Out of these cookies, the cookies that are categorized as necessary are stored on your browser as they are essential for the working of basic functionalities...\u001b[22m\n\u001b[2m\t\t\t\t\u001b[22m\n\u001b[2m\t\t\t\t\t\t\t\u001b[22m\n\u001b[2m\t\t\u001b[22m\n\u001b[2m\t\t\u001b[22m\n\u001b[2m\t\t\t\t\t\t\t\t\t\t\t\t\u001b[22m\n\u001b[2m\t\t\t\t\t\t\u001b[22m\n\u001b[2m\t\t\t\t\t\t\t\u001b[22m\n\u001b[2m\t\t\t\t\t\t\t\tNecessary\t\t\t\t\t\t\t\u001b[22m\n\u001b[2m\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\u001b[22m\n\u001b[2m\t\t\t\t\t\t\t\t\t\u001b[22m\n\u001b[2m\t\t\t\t\t\t\t\t\tNecessary\u001b[22m\n\u001b[2m\t\t\t\t\t\t\t\t\u001b[22m\n\u001b[2m\t\t\t\t\t\t\t\tAlways Enabled\u001b[22m\n\u001b[2m\t\t\t\t\t\t\t\t\t\t\t\t\t\u001b[22m\n\u001b[2m\t\t\t\t\t\t\u001b[22m\n\u001b[2m\t\t\t\t\t\t\t\u001b[22m\n\u001b[2m\t\t\t\t\t\t\t\t\u001b[22m\n\u001b[2m\t\t\t\t\t\t\t\t\tNecessary cookies are absolutely essential for the website to function properly. This category only includes cookies that ensures basic functionalities and security features of the website. These cookies do not store any personal information.\t\t\t\t\t\t\t\t\u001b[22m\n\u001b[2m\t\t\t\t\t\t\t\u001b[22m\n\u001b[2m\t\t\t\t\t\t\u001b[22m\n\u001b[2m\t\t\t\t\t\u001b[22m\n\u001b[2m\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\u001b[22m\n\u001b[2m\t\t\t\t\t\t\u001b[22m\n\u001b[2m\t\t\t\t\t\t\t\u001b[22m\n\u001b[2m\t\t\t\t\t\t\t\tNon-necessary\t\t\t\t\t\t\t\u001b[22m\n\u001b[2m\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\u001b[22m\n\u001b[2m\t\t\t\t\t\t\t\t\t\u001b[22m\n\u001b[2m\t\t\t\t\t\t\t\t\tNon-necessary\u001b[22m\n\u001b[2m\t\t\t\t\t\t\t\t\u001b[22m\n\u001b[2m\t\t\t\t\t\t\t\t\t\t\t\t\t\u001b[22m\n\u001b[2m\t\t\t\t\t\t\u001b[22m\n\u001b[2m\t\t\t\t\t\t\t\u001b[22m\n\u001b[2m\t\t\t\t\t\t\t\t\u001b[22m\n\u001b[2m\t\t\t\t\t\t\t\t\tAny cookies that may not be particularly necessary for the website to function and is used specifically to collect user personal data via analytics, ads, other embedded contents are termed as non-necessary cookies. It is mandatory to procure user consent prior to running these cookies on your website.\t\t\t\t\t\t\t\t\u001b[22m\n\u001b[2m\t\t\t\t\t\t\t\u001b[22m\n\u001b[2m\t\t\t\t\t\t\u001b[22m\n\u001b[2m\t\t\t\t\t\u001b[22m\n\u001b[2m\t\t\t\t\t\t\t\t\t\t\u001b[22m\n\u001b[2m\t\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\t\t  \u001b[22m\n\u001b[2m\t\t  \u001b[22m\n\u001b[2m\t\t\t\u001b[22m\n\u001b[2m\t\t\t\t\u001b[22m\n\u001b[2m\t\t\t\t\t\u001b[22m\n\u001b[2m\t\t\t\t\t\t\u001b[22m\n\u001b[2m\t\t\t\t\t\t\u001b[22m\n\u001b[2m\t\t\t\t\t\t\t\t\t\t\t\t\t\t\tSAVE & ACCEPT\u001b[22m\n\u001b[2m\t\t\t\t\t\t\t\t\t\t\t\t\t\u001b[22m\n\u001b[2m\t\t\t\t\t\t\u001b[22m\n\u001b[2m\t\t\t\t\t\u001b[22m\n\u001b[2m\t\t\t\t\u001b[22m\n\u001b[2m\t\t\t\u001b[22m\n\u001b[2m\t\t\u001b[22m\n\u001b[2m\t\u001b[22m\n\u001b[2m  \u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2mNotifications\"\u001b[22m\n\n    at /Users/barun.tayenjam/Documents/Code/wordpress-matrix/tests/e2e/tests/purchase.spec.js:18:40",
+                        "location": {
+                          "file": "/Users/barun.tayenjam/Documents/Code/wordpress-matrix/tests/e2e/tests/purchase.spec.js",
+                          "column": 40,
+                          "line": 18
+                        },
+                        "snippet": "  16 |     // 2. Cart page shows item\n  17 |     await page.goto('/cart/', { waitUntil: 'domcontentloaded' });\n> 18 |     await expect(page.locator('body')).toContainText('Custom Connector');\n     |                                        ^\n  19 |     // 3. Checkout page renders with billing + payment gateway\n  20 |     await page.goto('/checkout/', { waitUntil: 'domcontentloaded' });\n  21 |     await expect(page.locator('#billing_first_name')).toBeVisible();"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "/Users/barun.tayenjam/Documents/Code/wordpress-matrix/tests/e2e/tests/purchase.spec.js",
+                            "column": 40,
+                            "line": 18
+                          },
+                          "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoContainText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator: locator('body')\nTimeout: 5000ms\n\u001b[32m- Expected substring  -   1\u001b[39m\n\u001b[31m+ Received string     + 383\u001b[39m\n\n\u001b[32m- Custom Connector\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+ \u001b[43m\t\u001b[49m\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+ \u001b[43m\t\t\t\t\t\u001b[49m\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+ \u001b[43m\t\u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m\t\t\u001b[49m\u001b[39m\n\u001b[31m+ \t\t\tLet Team Grazitti walk you through our Alteryx Connectors. Talk to an Expert!\u001b[43m\t\t\u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m        \u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m            \u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m            \t                \u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m\t\t    \t\u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m\t\t        \t\u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m\t\t    \t\u001b[49m\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+ \t\t    \tHome\u001b[39m\n\u001b[31m+ Connectors\u001b[39m\n\u001b[31m+  Resources\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+ \tBlog\u001b[39m\n\u001b[31m+ \tUse Cases\u001b[39m\n\u001b[31m+ \tVideos\u001b[39m\n\u001b[31m+ \tInfographics\u001b[39m\n\u001b[31m+ \tE-Books\u001b[39m\n\u001b[31m+ \tWebinar\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+  Partner\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+ \tAlteryx Reseller\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+ Help\u001b[39m\n\u001b[31m+ FAQ\u001b[39m\n\u001b[31m+ Cart\u001b[39m\n\u001b[31m+ (Untitled)\u001b[39m\n\u001b[31m+ Login\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+ \tSign In\u001b[39m\n\u001b[31m+ \tRegister\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+ \u001b[43m            \u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m        \u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m    \u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m\t\u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m\t\t\t\t\u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m\t\t\t\t\u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m\t\t\t\t\t\u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m\t\t\t\t\t\t\u001b[49m\u001b[39m\n\u001b[31m+ \t\t\t\t\t        Connect Alteryx with more Platforms\u001b[39m\n\u001b[31m+ \u001b[43m\t\t\t\t\t    \u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m\t\t\t\t\t    \u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m\t\t\t\t\t\u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m\t\t\t\t\u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m\t\t\t\u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m\t\t\t\u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m\t\t\u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m\t\t\u001b[49m\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+ \u001b[43m\t\u001b[49m\u001b[39m\n\u001b[31m+ \t\tCart\u001b[43m\t\u001b[49m\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+ \u001b[43m\t\u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m\t\u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m\t\t\u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m\t\u001b[49m\u001b[39m\n\u001b[31m+ \t\tYour cart is currently empty.\u001b[43m\t\u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m\t\u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m\t\t\u001b[49m\u001b[39m\n\u001b[31m+ \t\t\tReturn to shop\u001b[43m\t\t\u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m\t\u001b[49m\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+ \u001b[43m\t\u001b[49m\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+ \u001b[43m\t\u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m\t\t\u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m\t\u001b[49m\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+ \u001b[43m\t\u001b[49m\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+ \u001b[43m\t\u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m    \u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m        \u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m                            \u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m                \u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m    \u001b[49m\u001b[39m\n\u001b[31m+         Watch Grazitti's Alteryx Connectors in Action\u001b[39m\n\u001b[31m+         Learn more by signing up for a personalized demo.\u001b[39m\n\u001b[31m+ \u001b[43m    \u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m    \u001b[49m\u001b[39m\n\u001b[31m+         REQUEST A DEMOPlease wait for sometime, before applying for another trial.\u001b[39m\n\u001b[31m+ \u001b[43m     \u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m    \u001b[49m\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+ \u001b[43m                      \u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m            \u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m            \t\u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m            \t\t\u001b[49m\u001b[39m\n\u001b[31m+     \t\t        \t© 2026 Grazitti Interactive. All rights reserved.\u001b[39m\n\u001b[31m+ \u001b[43m    \t\t        \t\u001b[49m\u001b[39m\n\u001b[31m+     \t\t        \t\tSitemap\u001b[39m\n\u001b[31m+     \t\t        \t\tPrivacy Policy\u001b[39m\n\u001b[31m+     \t\t        \t\t EULA\u001b[39m\n\u001b[31m+     \t\t        \t\t Terms and Conditions\u001b[39m\n\u001b[31m+ \u001b[43m    \t\t        \t\u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m    \t            \u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m                \u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m            \u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m        \u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m        \u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m        \u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m\t\t\u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m\t\t\t\u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m\t\t\t\t\u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m\t\t\t\t\t\u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m\t\t\t\t\t\u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m                    \u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m                    \u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m                    \u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m                    \u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m\t\t\t\t\u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m\t\t\t\u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m\t\t\u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m    \u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m    \u001b[49m\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+ \u001b[43m    \u001b[49m\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+ \u001b[43m    \u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m        \u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m            \u001b[49m\u001b[39m\n\u001b[31m+                 ×\u001b[39m\n\u001b[31m+ \u001b[43m            \u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m            \u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m                \u001b[49m\u001b[39m\n\u001b[31m+                 Thank you for requesting a demo!\u001b[39m\n\u001b[31m+ \u001b[43m                \u001b[49m\u001b[39m\n\u001b[31m+                 Our technical team will get in touch with you shortly.\u001b[39m\n\u001b[31m+ \u001b[43m             \u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m        \u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m    \u001b[49m\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+ \u001b[43m    \u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m        \u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m            \u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m                \u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m                    \u001b[49m\u001b[39m\n\u001b[31m+                         ×\u001b[39m\n\u001b[31m+                         Request A Demo\u001b[39m\n\u001b[31m+ \u001b[43m                    \u001b[49m\u001b[39m\n\u001b[31m+                     *Name **Email Address **Job Title**Phone Number*Company Name **Industry*Select Industry*Agriculture Travel, Recreation and Leisure Telecommunications Hi-Tech Services Real Estate & Construction Manufacturing    Healthcare, Pharmaceuticals & Biotech BFSI Energy & Utilities Education Consumer Services Business Services Retail & Ecommerce Media & Entertainment Other *Country *Select...AbkhaziaAfghanistanAlbaniaAlgeriaAndorraAngolaAntigua and BarbudaArgentinaArmeniaAustraliaAustriaAzerbaijanBahamasBahrainBangladeshBarbadosBelarusBelgiumBelizeBeninBhutanBoliviaBosnia and HerzegovinaBotswanaBrazilBruneiBulgariaBurkina FasoBurmaBurundiCÃ´te d'IvoireCambodiaCameroonCanadaCape VerdeCentral African RepublicChadChileChinaColombiaComorosCongoCook IslandsCosta RicaCroatiaCubaCyprusCzech RepublicDenmarkDjiboutiDominicaDominican RepublicEast TimorEcuadorEgyptEl SalvadorEquatorial GuineaEritreaEstoniaEthiopiaFijiFinlandFranceGabonGambiaGeorgiaGermanyGhanaGreeceGrenadaGuatemalaGuineaGuinea-BissauGuyanaHaitiHondurasHungaryIcelandIndiaIndonesiaIranIraqIrelandIsraelItalyIvory CoastJamaicaJapanJordanKazakhstanKenyaKiribatiKorea, NorthKorea, SouthKosovoKuwaitKyrgyzstanLaosLatviaLebanonLesothoLiberiaLibyaLiechtensteinLithuaniaLuxembourgMacedoniaMadagascarMalawiMalaysiaMaldivesMaliMaltaMarshall IslandsMauritaniaMauritiusMexicoMicronesiaMoldovaMonacoMongoliaMontenegroMoroccoMozambiqueMyanmar / BurmaNagorno-KarabakhNamibiaNauruNepalNetherlandsNew ZealandNicaraguaNigerNigeriaNiueNorthern CyprusNorwayOmanPakistanPalauPalestinePanamaPapua New GuineaParaguayPeruPhilippinesPolandPortugalQatarRomaniaRussiaRwandaSÃ£o TomÃ© and PrÃ­ncipeSahrawi Arab Democratic RepublicSaint Kitts and NevisSaint LuciaSaint Vincent and the GrenadinesSamoaSan MarinoSaudi ArabiaSenegalSerbiaSeychellesSierra LeoneSingaporeSlovakiaSloveniaSolomon IslandsSomaliaSomalilandSouth AfricaSouth OssetiaSpainSri LankaSudanSurinameSwazilandSwedenSwitzerlandSyriaTaiwanTajikistanTanzaniaThailandTimor-Leste / East TimorTogoTongaTrinidad and TobagoTunisiaTurkeyTurkmenistanTuvaluUgandaUkraineUnited Arab EmiratesUnited KingdomUnited StatesUruguayUzbekistanVanuatuVatican CityVenezuelaVietnamYemenZambiaZimbabwe*Message*** Check here to indicate that you have read and agree to the terms of the End User License Agreement.**I understand and agree that the information submitted in this form will be transmitted to, stored and processed by Grazitti Interactive, in accordance with their Privacy Policy.Submit\u001b[39m\n\u001b[31m+ \u001b[43m                    \u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m                \u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m            \u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m        \u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m    \u001b[49m\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+ \u001b[43m  \u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m    \u001b[49m\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+ \u001b[43m      \u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m      \u001b[49m\u001b[39m\n\u001b[31m+         Get In Touch\u001b[39m\n\u001b[31m+         ×\u001b[39m\n\u001b[31m+ \u001b[43m      \u001b[49m\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+ \u001b[43m      \u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m      \u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m        \u001b[49m\u001b[39m\n\u001b[31m+ ******Select Industry*Agriculture Travel, Recreation and Leisure Telecommunications Hi-Tech Services Real Estate & Construction Manufacturing    Healthcare, Pharmaceuticals & Biotech BFSI Energy & Utilities Education Consumer Services Business Services Retail & Ecommerce Media & Entertainment Other *Country*AbkhaziaAfghanistanAlbaniaAlgeriaAndorraAngolaAntigua and BarbudaArgentinaArmeniaAustraliaAustriaAzerbaijanBahamasBahrainBangladeshBarbadosBelarusBelgiumBelizeBeninBhutanBoliviaBosnia and HerzegovinaBotswanaBrazilBruneiBulgariaBurkina FasoBurmaBurundiCÃ´te d'IvoireCambodiaCameroonCanadaCape VerdeCentral African RepublicChadChileChinaColombiaComorosCongoCook IslandsCosta RicaCroatiaCubaCyprusCzech RepublicDenmarkDjiboutiDominicaDominican RepublicEast TimorEcuadorEgyptEl SalvadorEquatorial GuineaEritreaEstoniaEthiopiaFijiFinlandFranceGabonGambiaGeorgiaGermanyGhanaGreeceGrenadaGuatemalaGuineaGuinea-BissauGuyanaHaitiHondurasHungaryIcelandIndiaIndonesiaIranIraqIrelandIsraelItalyIvory CoastJamaicaJapanJordanKazakhstanKenyaKiribatiKorea, NorthKorea, SouthKosovoKuwaitKyrgyzstanLaosLatviaLebanonLesothoLiberiaLibyaLiechtensteinLithuaniaLuxembourgMacedoniaMadagascarMalawiMalaysiaMaldivesMaliMaltaMarshall IslandsMauritaniaMauritiusMexicoMicronesiaMoldovaMonacoMongoliaMontenegroMoroccoMozambiqueMyanmar / BurmaNagorno-KarabakhNamibiaNauruNepalNetherlandsNew ZealandNicaraguaNigerNigeriaNiueNorthern CyprusNorwayOmanPakistanPalauPalestinePanamaPapua New GuineaParaguayPeruPhilippinesPolandPortugalQatarRomaniaRussiaRwandaSÃ£o TomÃ© and PrÃ­ncipeSahrawi Arab Democratic RepublicSaint Kitts and NevisSaint LuciaSaint Vincent and the GrenadinesSamoaSan MarinoSaudi ArabiaSenegalSerbiaSeychellesSierra LeoneSingaporeSlovakiaSloveniaSolomon IslandsSomaliaSomalilandSouth AfricaSouth OssetiaSpainSri LankaSudanSurinameSwazilandSwedenSwitzerlandSyriaTaiwanTajikistanTanzaniaThailandTimor-Leste / East TimorTogoTongaTrinidad and TobagoTunisiaTurkeyTurkmenistanTuvaluUgandaUkraineUnited Arab EmiratesUnited KingdomUnited StatesUruguayUzbekistanVanuatuVatican CityVenezuelaVietnamYemenZambiaZimbabwe**I understand and agree that the information submitted in this form will be transmitted to, stored and processed by Grazitti Interactive, in accordance with their Privacy Policy.Submit\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+ \u001b[43m        \u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m            \u001b[49m\u001b[39m\n\u001b[31m+             Thanks for your interest!\u001b[39m\n\u001b[31m+ \u001b[43m            \u001b[49m\u001b[39m\n\u001b[31m+             Our team will get in touch with you shortly.\u001b[39m\n\u001b[31m+ \u001b[43m        \u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m      \u001b[49m\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+ \u001b[43m      \u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m      \u001b[49m\u001b[39m\n\u001b[31m+         Close\u001b[39m\n\u001b[31m+ \u001b[43m      \u001b[49m\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+ \u001b[43m    \u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m  \u001b[49m\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+ \u001b[43m    \u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m    \u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m      \u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m      \u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m      \u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m        \u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m      \u001b[49m\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+ \u001b[43m          \u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m      \u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m    \u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m  \u001b[49m\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+ By continuing to use our website, you consent to the use of cookies. Please refer our cookie policy for more details. Got it!Privacy & Cookies Policy\u001b[39m\n\u001b[31m+ \u001b[43m  \u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m\t\u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m\t\t  \u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m\t\t\t\u001b[49m\u001b[39m\n\u001b[31m+ \t\t\tClose\u001b[39m\n\u001b[31m+ \u001b[43m\t\t  \u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m\t\t  \u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m\t\t\t\u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m\t\u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m\t\t\u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m\t\t\t\u001b[49m\u001b[39m\n\u001b[31m+ \t\t\t\tPrivacy Overview\u001b[43m\t\t\t\t\u001b[49m\u001b[39m\n\u001b[31m+ \t\t\t\t\tThis website uses cookies to improve your experience while you navigate through the website. Out of these cookies, the cookies that are categorized as necessary are stored on your browser as they are essential for the working of basic functionalities...\u001b[39m\n\u001b[31m+ \u001b[43m\t\t\t\t\u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m\t\t\t\t\t\t\t\u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m\t\t\u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m\t\t\u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m\t\t\t\t\t\t\t\t\t\t\t\t\u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m\t\t\t\t\t\t\u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m\t\t\t\t\t\t\t\u001b[49m\u001b[39m\n\u001b[31m+ \t\t\t\t\t\t\t\tNecessary\u001b[43m\t\t\t\t\t\t\t\u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m\t\t\t\t\t\t\t\t\t\u001b[49m\u001b[39m\n\u001b[31m+ \t\t\t\t\t\t\t\t\tNecessary\u001b[39m\n\u001b[31m+ \u001b[43m\t\t\t\t\t\t\t\t\u001b[49m\u001b[39m\n\u001b[31m+ \t\t\t\t\t\t\t\tAlways Enabled\u001b[39m\n\u001b[31m+ \u001b[43m\t\t\t\t\t\t\t\t\t\t\t\t\t\u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m\t\t\t\t\t\t\u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m\t\t\t\t\t\t\t\u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m\t\t\t\t\t\t\t\t\u001b[49m\u001b[39m\n\u001b[31m+ \t\t\t\t\t\t\t\t\tNecessary cookies are absolutely essential for the website to function properly. This category only includes cookies that ensures basic functionalities and security features of the website. These cookies do not store any personal information.\u001b[43m\t\t\t\t\t\t\t\t\u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m\t\t\t\t\t\t\t\u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m\t\t\t\t\t\t\u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m\t\t\t\t\t\u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m\t\t\t\t\t\t\u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m\t\t\t\t\t\t\t\u001b[49m\u001b[39m\n\u001b[31m+ \t\t\t\t\t\t\t\tNon-necessary\u001b[43m\t\t\t\t\t\t\t\u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m\t\t\t\t\t\t\t\t\t\u001b[49m\u001b[39m\n\u001b[31m+ \t\t\t\t\t\t\t\t\tNon-necessary\u001b[39m\n\u001b[31m+ \u001b[43m\t\t\t\t\t\t\t\t\u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m\t\t\t\t\t\t\t\t\t\t\t\t\t\u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m\t\t\t\t\t\t\u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m\t\t\t\t\t\t\t\u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m\t\t\t\t\t\t\t\t\u001b[49m\u001b[39m\n\u001b[31m+ \t\t\t\t\t\t\t\t\tAny cookies that may not be particularly necessary for the website to function and is used specifically to collect user personal data via analytics, ads, other embedded contents are termed as non-necessary cookies. It is mandatory to procure user consent prior to running these cookies on your website.\u001b[43m\t\t\t\t\t\t\t\t\u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m\t\t\t\t\t\t\t\u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m\t\t\t\t\t\t\u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m\t\t\t\t\t\u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m\t\t\t\t\t\t\t\t\t\t\u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m\t\u001b[49m\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+ \u001b[43m\t\t  \u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m\t\t  \u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m\t\t\t\u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m\t\t\t\t\u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m\t\t\t\t\t\u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m\t\t\t\t\t\t\u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m\t\t\t\t\t\t\u001b[49m\u001b[39m\n\u001b[31m+ \t\t\t\t\t\t\t\t\t\t\t\t\t\t\tSAVE & ACCEPT\u001b[39m\n\u001b[31m+ \u001b[43m\t\t\t\t\t\t\t\t\t\t\t\t\t\u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m\t\t\t\t\t\t\u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m\t\t\t\t\t\u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m\t\t\t\t\u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m\t\t\t\u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m\t\t\u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m\t\u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m  \u001b[49m\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+ Notifications\u001b[39m\n\nCall log:\n\u001b[2m  - Expect \"toContainText\" locator('body') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for locator('body')\u001b[22m\n\u001b[2m    14 × locator resolved to <body class=\"wp-singular page-template-default page page-id-6 wp-custom-logo wp-theme-alteryx theme-alteryx kc-css-system woocommerce-cart woocommerce-page woocommerce-js no-sidebar woocommerce-active\">…</body>\u001b[22m\n\u001b[2m       - unexpected value \"\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\t\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\t\t\t\t\t\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\t\u001b[22m\n\u001b[2m\t\t\u001b[22m\n\u001b[2m\t\t\tLet Team Grazitti walk you through our Alteryx Connectors. Talk to an Expert!\t\t\u001b[22m\n\u001b[2m        \u001b[22m\n\u001b[2m            \u001b[22m\n\u001b[2m            \t                \u001b[22m\n\u001b[2m\t\t    \t\u001b[22m\n\u001b[2m\t\t        \t\u001b[22m\n\u001b[2m\t\t    \t\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\t\t    \tHome\u001b[22m\n\u001b[2mConnectors\u001b[22m\n\u001b[2m Resources\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\tBlog\u001b[22m\n\u001b[2m\tUse Cases\u001b[22m\n\u001b[2m\tVideos\u001b[22m\n\u001b[2m\tInfographics\u001b[22m\n\u001b[2m\tE-Books\u001b[22m\n\u001b[2m\tWebinar\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m Partner\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\tAlteryx Reseller\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2mHelp\u001b[22m\n\u001b[2mFAQ\u001b[22m\n\u001b[2mCart\u001b[22m\n\u001b[2m(Untitled)\u001b[22m\n\u001b[2mLogin\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\tSign In\u001b[22m\n\u001b[2m\tRegister\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m            \u001b[22m\n\u001b[2m        \u001b[22m\n\u001b[2m    \u001b[22m\n\u001b[2m\t\u001b[22m\n\u001b[2m\t\t\t\t\u001b[22m\n\u001b[2m\t\t\t\t\u001b[22m\n\u001b[2m\t\t\t\t\t\u001b[22m\n\u001b[2m\t\t\t\t\t\t\u001b[22m\n\u001b[2m\t\t\t\t\t        Connect Alteryx with more Platforms\u001b[22m\n\u001b[2m\t\t\t\t\t    \u001b[22m\n\u001b[2m\t\t\t\t\t    \u001b[22m\n\u001b[2m\t\t\t\t\t\u001b[22m\n\u001b[2m\t\t\t\t\u001b[22m\n\u001b[2m\t\t\t\u001b[22m\n\u001b[2m\t\t\t\u001b[22m\n\u001b[2m\t\t\u001b[22m\n\u001b[2m\t\t\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\t\u001b[22m\n\u001b[2m\t\tCart\t\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\t\u001b[22m\n\u001b[2m\t\u001b[22m\n\u001b[2m\t\t\u001b[22m\n\u001b[2m\t\u001b[22m\n\u001b[2m\t\tYour cart is currently empty.\t\u001b[22m\n\u001b[2m\t\u001b[22m\n\u001b[2m\t\t\u001b[22m\n\u001b[2m\t\t\tReturn to shop\t\t\u001b[22m\n\u001b[2m\t\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\t\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\t\u001b[22m\n\u001b[2m\t\t\u001b[22m\n\u001b[2m\t\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\t\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\t\u001b[22m\n\u001b[2m    \u001b[22m\n\u001b[2m        \u001b[22m\n\u001b[2m                            \u001b[22m\n\u001b[2m                \u001b[22m\n\u001b[2m    \u001b[22m\n\u001b[2m        Watch Grazitti's Alteryx Connectors in Action\u001b[22m\n\u001b[2m        Learn more by signing up for a personalized demo.\u001b[22m\n\u001b[2m    \u001b[22m\n\u001b[2m    \u001b[22m\n\u001b[2m        REQUEST A DEMOPlease wait for sometime, before applying for another trial.\u001b[22m\n\u001b[2m     \u001b[22m\n\u001b[2m    \u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m                      \u001b[22m\n\u001b[2m            \u001b[22m\n\u001b[2m            \t\u001b[22m\n\u001b[2m            \t\t\u001b[22m\n\u001b[2m    \t\t        \t© 2026 Grazitti Interactive. All rights reserved.\u001b[22m\n\u001b[2m    \t\t        \t\u001b[22m\n\u001b[2m    \t\t        \t\tSitemap\u001b[22m\n\u001b[2m    \t\t        \t\tPrivacy Policy\u001b[22m\n\u001b[2m    \t\t        \t\t EULA\u001b[22m\n\u001b[2m    \t\t        \t\t Terms and Conditions\u001b[22m\n\u001b[2m    \t\t        \t\u001b[22m\n\u001b[2m    \t            \u001b[22m\n\u001b[2m                \u001b[22m\n\u001b[2m            \u001b[22m\n\u001b[2m        \u001b[22m\n\u001b[2m        \u001b[22m\n\u001b[2m        \u001b[22m\n\u001b[2m\t\t\u001b[22m\n\u001b[2m\t\t\t\u001b[22m\n\u001b[2m\t\t\t\t\u001b[22m\n\u001b[2m\t\t\t\t\t\u001b[22m\n\u001b[2m\t\t\t\t\t\u001b[22m\n\u001b[2m                    \u001b[22m\n\u001b[2m                    \u001b[22m\n\u001b[2m                    \u001b[22m\n\u001b[2m                    \u001b[22m\n\u001b[2m\t\t\t\t\u001b[22m\n\u001b[2m\t\t\t\u001b[22m\n\u001b[2m\t\t\u001b[22m\n\u001b[2m    \u001b[22m\n\u001b[2m    \u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m    \u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m    \u001b[22m\n\u001b[2m        \u001b[22m\n\u001b[2m            \u001b[22m\n\u001b[2m                ×\u001b[22m\n\u001b[2m            \u001b[22m\n\u001b[2m            \u001b[22m\n\u001b[2m                \u001b[22m\n\u001b[2m                Thank you for requesting a demo!\u001b[22m\n\u001b[2m                \u001b[22m\n\u001b[2m                Our technical team will get in touch with you shortly.\u001b[22m\n\u001b[2m             \u001b[22m\n\u001b[2m        \u001b[22m\n\u001b[2m    \u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m    \u001b[22m\n\u001b[2m        \u001b[22m\n\u001b[2m            \u001b[22m\n\u001b[2m                \u001b[22m\n\u001b[2m                    \u001b[22m\n\u001b[2m                        ×\u001b[22m\n\u001b[2m                        Request A Demo\u001b[22m\n\u001b[2m                    \u001b[22m\n\u001b[2m                    *Name **Email Address **Job Title**Phone Number*Company Name **Industry*Select Industry*Agriculture Travel, Recreation and Leisure Telecommunications Hi-Tech Services Real Estate & Construction Manufacturing    Healthcare, Pharmaceuticals & Biotech BFSI Energy & Utilities Education Consumer Services Business Services Retail & Ecommerce Media & Entertainment Other *Country *Select...AbkhaziaAfghanistanAlbaniaAlgeriaAndorraAngolaAntigua and BarbudaArgentinaArmeniaAustraliaAustriaAzerbaijanBahamasBahrainBangladeshBarbadosBelarusBelgiumBelizeBeninBhutanBoliviaBosnia and HerzegovinaBotswanaBrazilBruneiBulgariaBurkina FasoBurmaBurundiCÃ´te d'IvoireCambodiaCameroonCanadaCape VerdeCentral African RepublicChadChileChinaColombiaComorosCongoCook IslandsCosta RicaCroatiaCubaCyprusCzech RepublicDenmarkDjiboutiDominicaDominican RepublicEast TimorEcuadorEgyptEl SalvadorEquatorial GuineaEritreaEstoniaEthiopiaFijiFinlandFranceGabonGambiaGeorgiaGermanyGhanaGreeceGrenadaGuatemalaGuineaGuinea-BissauGuyanaHaitiHondurasHungaryIcelandIndiaIndonesiaIranIraqIrelandIsraelItalyIvory CoastJamaicaJapanJordanKazakhstanKenyaKiribatiKorea, NorthKorea, SouthKosovoKuwaitKyrgyzstanLaosLatviaLebanonLesothoLiberiaLibyaLiechtensteinLithuaniaLuxembourgMacedoniaMadagascarMalawiMalaysiaMaldivesMaliMaltaMarshall IslandsMauritaniaMauritiusMexicoMicronesiaMoldovaMonacoMongoliaMontenegroMoroccoMozambiqueMyanmar / BurmaNagorno-KarabakhNamibiaNauruNepalNetherlandsNew ZealandNicaraguaNigerNigeriaNiueNorthern CyprusNorwayOmanPakistanPalauPalestinePanamaPapua New GuineaParaguayPeruPhilippinesPolandPortugalQatarRomaniaRussiaRwandaSÃ£o TomÃ© and PrÃ­ncipeSahrawi Arab Democratic RepublicSaint Kitts and NevisSaint LuciaSaint Vincent and the GrenadinesSamoaSan MarinoSaudi ArabiaSenegalSerbiaSeychellesSierra LeoneSingaporeSlovakiaSloveniaSolomon IslandsSomaliaSomalilandSouth AfricaSouth OssetiaSpainSri LankaSudanSurinameSwazilandSwedenSwitzerlandSyriaTaiwanTajikistanTanzaniaThailandTimor-Leste / East TimorTogoTongaTrinidad and TobagoTunisiaTurkeyTurkmenistanTuvaluUgandaUkraineUnited Arab EmiratesUnited KingdomUnited StatesUruguayUzbekistanVanuatuVatican CityVenezuelaVietnamYemenZambiaZimbabwe*Message*** Check here to indicate that you have read and agree to the terms of the End User License Agreement.**I understand and agree that the information submitted in this form will be transmitted to, stored and processed by Grazitti Interactive, in accordance with their Privacy Policy.Submit\u001b[22m\n\u001b[2m                    \u001b[22m\n\u001b[2m                \u001b[22m\n\u001b[2m            \u001b[22m\n\u001b[2m        \u001b[22m\n\u001b[2m    \u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m  \u001b[22m\n\u001b[2m    \u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m      \u001b[22m\n\u001b[2m      \u001b[22m\n\u001b[2m        Get In Touch\u001b[22m\n\u001b[2m        ×\u001b[22m\n\u001b[2m      \u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m      \u001b[22m\n\u001b[2m      \u001b[22m\n\u001b[2m        \u001b[22m\n\u001b[2m******Select Industry*Agriculture Travel, Recreation and Leisure Telecommunications Hi-Tech Services Real Estate & Construction Manufacturing    Healthcare, Pharmaceuticals & Biotech BFSI Energy & Utilities Education Consumer Services Business Services Retail & Ecommerce Media & Entertainment Other *Country*AbkhaziaAfghanistanAlbaniaAlgeriaAndorraAngolaAntigua and BarbudaArgentinaArmeniaAustraliaAustriaAzerbaijanBahamasBahrainBangladeshBarbadosBelarusBelgiumBelizeBeninBhutanBoliviaBosnia and HerzegovinaBotswanaBrazilBruneiBulgariaBurkina FasoBurmaBurundiCÃ´te d'IvoireCambodiaCameroonCanadaCape VerdeCentral African RepublicChadChileChinaColombiaComorosCongoCook IslandsCosta RicaCroatiaCubaCyprusCzech RepublicDenmarkDjiboutiDominicaDominican RepublicEast TimorEcuadorEgyptEl SalvadorEquatorial GuineaEritreaEstoniaEthiopiaFijiFinlandFranceGabonGambiaGeorgiaGermanyGhanaGreeceGrenadaGuatemalaGuineaGuinea-BissauGuyanaHaitiHondurasHungaryIcelandIndiaIndonesiaIranIraqIrelandIsraelItalyIvory CoastJamaicaJapanJordanKazakhstanKenyaKiribatiKorea, NorthKorea, SouthKosovoKuwaitKyrgyzstanLaosLatviaLebanonLesothoLiberiaLibyaLiechtensteinLithuaniaLuxembourgMacedoniaMadagascarMalawiMalaysiaMaldivesMaliMaltaMarshall IslandsMauritaniaMauritiusMexicoMicronesiaMoldovaMonacoMongoliaMontenegroMoroccoMozambiqueMyanmar / BurmaNagorno-KarabakhNamibiaNauruNepalNetherlandsNew ZealandNicaraguaNigerNigeriaNiueNorthern CyprusNorwayOmanPakistanPalauPalestinePanamaPapua New GuineaParaguayPeruPhilippinesPolandPortugalQatarRomaniaRussiaRwandaSÃ£o TomÃ© and PrÃ­ncipeSahrawi Arab Democratic RepublicSaint Kitts and NevisSaint LuciaSaint Vincent and the GrenadinesSamoaSan MarinoSaudi ArabiaSenegalSerbiaSeychellesSierra LeoneSingaporeSlovakiaSloveniaSolomon IslandsSomaliaSomalilandSouth AfricaSouth OssetiaSpainSri LankaSudanSurinameSwazilandSwedenSwitzerlandSyriaTaiwanTajikistanTanzaniaThailandTimor-Leste / East TimorTogoTongaTrinidad and TobagoTunisiaTurkeyTurkmenistanTuvaluUgandaUkraineUnited Arab EmiratesUnited KingdomUnited StatesUruguayUzbekistanVanuatuVatican CityVenezuelaVietnamYemenZambiaZimbabwe**I understand and agree that the information submitted in this form will be transmitted to, stored and processed by Grazitti Interactive, in accordance with their Privacy Policy.Submit\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m        \u001b[22m\n\u001b[2m            \u001b[22m\n\u001b[2m            Thanks for your interest!\u001b[22m\n\u001b[2m            \u001b[22m\n\u001b[2m            Our team will get in touch with you shortly.\u001b[22m\n\u001b[2m        \u001b[22m\n\u001b[2m      \u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m      \u001b[22m\n\u001b[2m      \u001b[22m\n\u001b[2m        Close\u001b[22m\n\u001b[2m      \u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m    \u001b[22m\n\u001b[2m  \u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m    \u001b[22m\n\u001b[2m    \u001b[22m\n\u001b[2m      \u001b[22m\n\u001b[2m      \u001b[22m\n\u001b[2m      \u001b[22m\n\u001b[2m        \u001b[22m\n\u001b[2m      \u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m          \u001b[22m\n\u001b[2m      \u001b[22m\n\u001b[2m    \u001b[22m\n\u001b[2m  \u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2mBy continuing to use our website, you consent to the use of cookies. Please refer our cookie policy for more details. Got it!Privacy & Cookies Policy\u001b[22m\n\u001b[2m  \u001b[22m\n\u001b[2m\t\u001b[22m\n\u001b[2m\t\t  \u001b[22m\n\u001b[2m\t\t\t\u001b[22m\n\u001b[2m\t\t\tClose\u001b[22m\n\u001b[2m\t\t  \u001b[22m\n\u001b[2m\t\t  \u001b[22m\n\u001b[2m\t\t\t\u001b[22m\n\u001b[2m\t\u001b[22m\n\u001b[2m\t\t\u001b[22m\n\u001b[2m\t\t\t\u001b[22m\n\u001b[2m\t\t\t\tPrivacy Overview\t\t\t\t\u001b[22m\n\u001b[2m\t\t\t\t\tThis website uses cookies to improve your experience while you navigate through the website. Out of these cookies, the cookies that are categorized as necessary are stored on your browser as they are essential for the working of basic functionalities...\u001b[22m\n\u001b[2m\t\t\t\t\u001b[22m\n\u001b[2m\t\t\t\t\t\t\t\u001b[22m\n\u001b[2m\t\t\u001b[22m\n\u001b[2m\t\t\u001b[22m\n\u001b[2m\t\t\t\t\t\t\t\t\t\t\t\t\u001b[22m\n\u001b[2m\t\t\t\t\t\t\u001b[22m\n\u001b[2m\t\t\t\t\t\t\t\u001b[22m\n\u001b[2m\t\t\t\t\t\t\t\tNecessary\t\t\t\t\t\t\t\u001b[22m\n\u001b[2m\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\u001b[22m\n\u001b[2m\t\t\t\t\t\t\t\t\t\u001b[22m\n\u001b[2m\t\t\t\t\t\t\t\t\tNecessary\u001b[22m\n\u001b[2m\t\t\t\t\t\t\t\t\u001b[22m\n\u001b[2m\t\t\t\t\t\t\t\tAlways Enabled\u001b[22m\n\u001b[2m\t\t\t\t\t\t\t\t\t\t\t\t\t\u001b[22m\n\u001b[2m\t\t\t\t\t\t\u001b[22m\n\u001b[2m\t\t\t\t\t\t\t\u001b[22m\n\u001b[2m\t\t\t\t\t\t\t\t\u001b[22m\n\u001b[2m\t\t\t\t\t\t\t\t\tNecessary cookies are absolutely essential for the website to function properly. This category only includes cookies that ensures basic functionalities and security features of the website. These cookies do not store any personal information.\t\t\t\t\t\t\t\t\u001b[22m\n\u001b[2m\t\t\t\t\t\t\t\u001b[22m\n\u001b[2m\t\t\t\t\t\t\u001b[22m\n\u001b[2m\t\t\t\t\t\u001b[22m\n\u001b[2m\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\u001b[22m\n\u001b[2m\t\t\t\t\t\t\u001b[22m\n\u001b[2m\t\t\t\t\t\t\t\u001b[22m\n\u001b[2m\t\t\t\t\t\t\t\tNon-necessary\t\t\t\t\t\t\t\u001b[22m\n\u001b[2m\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\u001b[22m\n\u001b[2m\t\t\t\t\t\t\t\t\t\u001b[22m\n\u001b[2m\t\t\t\t\t\t\t\t\tNon-necessary\u001b[22m\n\u001b[2m\t\t\t\t\t\t\t\t\u001b[22m\n\u001b[2m\t\t\t\t\t\t\t\t\t\t\t\t\t\u001b[22m\n\u001b[2m\t\t\t\t\t\t\u001b[22m\n\u001b[2m\t\t\t\t\t\t\t\u001b[22m\n\u001b[2m\t\t\t\t\t\t\t\t\u001b[22m\n\u001b[2m\t\t\t\t\t\t\t\t\tAny cookies that may not be particularly necessary for the website to function and is used specifically to collect user personal data via analytics, ads, other embedded contents are termed as non-necessary cookies. It is mandatory to procure user consent prior to running these cookies on your website.\t\t\t\t\t\t\t\t\u001b[22m\n\u001b[2m\t\t\t\t\t\t\t\u001b[22m\n\u001b[2m\t\t\t\t\t\t\u001b[22m\n\u001b[2m\t\t\t\t\t\u001b[22m\n\u001b[2m\t\t\t\t\t\t\t\t\t\t\u001b[22m\n\u001b[2m\t\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\t\t  \u001b[22m\n\u001b[2m\t\t  \u001b[22m\n\u001b[2m\t\t\t\u001b[22m\n\u001b[2m\t\t\t\t\u001b[22m\n\u001b[2m\t\t\t\t\t\u001b[22m\n\u001b[2m\t\t\t\t\t\t\u001b[22m\n\u001b[2m\t\t\t\t\t\t\u001b[22m\n\u001b[2m\t\t\t\t\t\t\t\t\t\t\t\t\t\t\tSAVE & ACCEPT\u001b[22m\n\u001b[2m\t\t\t\t\t\t\t\t\t\t\t\t\t\u001b[22m\n\u001b[2m\t\t\t\t\t\t\u001b[22m\n\u001b[2m\t\t\t\t\t\u001b[22m\n\u001b[2m\t\t\t\t\u001b[22m\n\u001b[2m\t\t\t\u001b[22m\n\u001b[2m\t\t\u001b[22m\n\u001b[2m\t\u001b[22m\n\u001b[2m  \u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2mNotifications\"\u001b[22m\n\n\n  16 |     // 2. Cart page shows item\n  17 |     await page.goto('/cart/', { waitUntil: 'domcontentloaded' });\n> 18 |     await expect(page.locator('body')).toContainText('Custom Connector');\n     |                                        ^\n  19 |     // 3. Checkout page renders with billing + payment gateway\n  20 |     await page.goto('/checkout/', { waitUntil: 'domcontentloaded' });\n  21 |     await expect(page.locator('#billing_first_name')).toBeVisible();\n    at /Users/barun.tayenjam/Documents/Code/wordpress-matrix/tests/e2e/tests/purchase.spec.js:18:40"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-11T08:04:01.527Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "/Users/barun.tayenjam/Documents/Code/wordpress-matrix/tests/e2e/test-results/tests-purchase-purchase-fl-30a42-le-stop-before-Place-Order-/test-failed-1.png"
+                        },
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "/Users/barun.tayenjam/Documents/Code/wordpress-matrix/tests/e2e/test-results/tests-purchase-purchase-fl-30a42-le-stop-before-Place-Order-/video.webm"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "/Users/barun.tayenjam/Documents/Code/wordpress-matrix/tests/e2e/test-results/tests-purchase-purchase-fl-30a42-le-stop-before-Place-Order-/error-context.md"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "/Users/barun.tayenjam/Documents/Code/wordpress-matrix/tests/e2e/tests/purchase.spec.js",
+                        "column": 40,
+                        "line": 18
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "07ff2864dd257999a8cb-64e1027fbdf48bc5c4b7",
+              "file": "tests/purchase.spec.js",
+              "line": 4,
+              "column": 3
+            },
+            {
+              "title": "license keys endpoint reachable in my-account",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 1633,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-11T08:04:11.800Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "07ff2864dd257999a8cb-931ba6be59bd1d45c930",
+              "file": "tests/purchase.spec.js",
+              "line": 28,
+              "column": 3
+            },
+            {
+              "title": "order-received with real completed order 2749 renders",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 1492,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-11T08:04:13.577Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "07ff2864dd257999a8cb-db6657c941a1e553bf4e",
+              "file": "tests/purchase.spec.js",
+              "line": 34,
+              "column": 3
+            },
+            {
+              "title": "invalid order id 999 returns 500 (documented bug)",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 1451,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-11T08:04:15.080Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "07ff2864dd257999a8cb-bd6eef4f1e1037f4c7b4",
+              "file": "tests/purchase.spec.js",
+              "line": 40,
+              "column": 3
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-12-11T08:02:49.190Z",
+    "duration": 87390.061,
+    "expected": 43,
+    "skipped": 0,
+    "unexpected": 1,
+    "flaky": 0
+  }
+}

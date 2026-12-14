@@ -69,8 +69,14 @@ case "$cmd" in
         fi
         exit 0
         ;;
+    up|stop)
+        # Record service names in call order so suites can assert
+        # lifecycle sequencing (e.g. import-db stops the site then starts it).
+        stub_record_args "$STUB_DIR/compose-ops.txt" "$@"
+        exit 0
+        ;;
     *)
-        # up, stop, rm, exec, build, ... succeed as no-ops
+        # rm, exec, build, ... succeed as no-ops
         exit 0
         ;;
 esac

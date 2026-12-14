@@ -106,15 +106,16 @@ else
     log_info "Source is a '$SOURCE_TYPE' site — skipping database clone (type has no database)"
 fi
 
-# Search and replace URLs in database (use HOST_IP so LAN devices resolve correctly)
+# Search and replace URLs in database (HOST_IP defaults to localhost)
 NEW_PORT="$(get_next_port)"
 if [[ "$SOURCE_TYPE" == "wp" ]]; then
 SOURCE_PORT="$(get_site_port "$SOURCE_SITE")"
 NEW_URL="http://${HOST_IP}:$NEW_PORT"
+LAN_IP="$(get_lan_ip)"
 
 log_info "Updating URLs in database..."
-# Cover LAN IP, legacy localhost, and 127.0.0.1 (container-internal) source URLs.
-for old in "http://${HOST_IP}:${SOURCE_PORT}" "http://localhost:${SOURCE_PORT}" "http://127.0.0.1:${SOURCE_PORT}"; do
+# Cover configured host, current LAN IP, localhost, and 127.0.0.1 source URLs.
+for old in "http://${HOST_IP}:${SOURCE_PORT}" "http://${LAN_IP}:${SOURCE_PORT}" "http://localhost:${SOURCE_PORT}" "http://127.0.0.1:${SOURCE_PORT}"; do
     [[ "$old" == "$NEW_URL" ]] && continue
     if ! run_wp_cli "$NEW_SITE" search-replace "$old" "$NEW_URL" --skip-plugins --skip-themes --quiet; then
         log_error "Failed to search-replace '$old' -> '$NEW_URL'"

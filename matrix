@@ -24,8 +24,8 @@ YELLOW='\033[1;33m'
 BLUE='\033[0;34m'
 NC='\033[0m'
 
-# Detect host LAN IP for user-facing URLs so other devices on the network can connect.
-# get_lan_ip / HOST_IP live in scripts/helpers.sh (shared with scripts/*.sh subprocesses).
+# User-facing host (HOST_IP, defaults to localhost; override via MATRIX_HOST)
+# and get_lan_ip live in scripts/helpers.sh (shared with scripts/*.sh subprocesses).
 
 JSON_OUTPUT=false
 
@@ -167,12 +167,21 @@ log_activity() {
 }
 
 
-# Load environment
+# Load environment (preserve explicit MATRIX_HOST override from caller env)
+_matrix_host_override="${MATRIX_HOST:-}"
+MATRIX_HOST_FROM_ENV=0
+if [[ -n "$_matrix_host_override" ]]; then
+    MATRIX_HOST_FROM_ENV=1
+fi
 if [[ -f "$PROJECT_ROOT/.env" ]]; then
     set -a
     source "$PROJECT_ROOT/.env"
     set +a
 fi
+if [[ -n "$_matrix_host_override" ]]; then
+    MATRIX_HOST="$_matrix_host_override"
+fi
+unset _matrix_host_override
 
 # Use podman-compose instead of docker-compose
 # Preset DOCKER_COMPOSE wins (tests/CI inject the stub; without this guard
@@ -200,6 +209,7 @@ source "$PROJECT_ROOT/config/validation.sh"
 
 # Load shared helper functions (stack detection, site lifecycle)
 source "$PROJECT_ROOT/scripts/helpers.sh"
+source "$PROJECT_ROOT/scripts/host-lib.sh"
 source "$PROJECT_ROOT/scripts/presets-lib.sh"
 source "$PROJECT_ROOT/scripts/ssl-lib.sh"
 source "$PROJECT_ROOT/scripts/doctor-lib.sh"
@@ -238,6 +248,7 @@ Usage: ./matrix <command> [options]
    stop              Stop all services and frontend
    restart           Restart all services and frontend
    status            Show system status including frontend
+   host [target]     Show or flip site access host (localhost|127.0.0.1|lan|IP) and sync DBs
    logs [site]       Show logs (all or specific site)
    clean             Clean up unused resources
 
@@ -261,7 +272,7 @@ Usage: ./matrix <command> [options]
     shell <service>   Access container shell (wp, db, nginx)
     wp <site> <args>  Run WP-CLI for a site
     url <name>        Show site URLs
-    import-db <n> <f> Import SQL dump (site name, file path)
+    import-db <n> <f> Import SQL dump (site name, file path; --reset-db drops the DB first)
     export-db <n> [f] Export database (site name, optional file)
     frontend <action> Manage frontend (start|stop|restart|status)
     mail             Open Mailpit email testing UI
@@ -2260,7 +2271,8 @@ setup_env() {
         gen_redis_pass=$(openssl rand -hex 16 2>/dev/null || head -c 32 /dev/urandom | base64 | tr -dc 'a-zA-Z0-9' | head -c 24)
         cat > "$PROJECT_ROOT/.env" << EOF
 # SiteMatrix environment — multi-PHP stack credentials and configs
-DOMAIN_SUFFIX=${HOST_IP}.nip.io
+MATRIX_HOST=localhost
+DOMAIN_SUFFIX=127.0.0.1.nip.io
 MYSQL_USER=wp_user
 MYSQL_PASSWORD=${gen_pass}
 MYSQL_ROOT_PASSWORD=${gen_root_pass}
@@ -2471,8 +2483,13 @@ import_db() {
     local site_name="${1:-}"
     local dump_file="${2:-}"
 
+    local reset_db=0
+    for arg in "$@"; do
+        [[ "$arg" == "--reset-db" ]] && reset_db=1
+    done
+
     if [[ -z "$site_name" || -z "$dump_file" ]]; then
-        log_error "Usage: ./matrix import-db <site-name> <dump-file>"
+        log_error "Usage: ./matrix import-db <site-name> <dump-file> [--reset-db]"
         return 1
     fi
     validate_site_name "$site_name" || return 1
@@ -2488,7 +2505,34 @@ import_db() {
     fi
 
     local db_name="${site_name}_db"
+
+    # Refuse to import into a non-empty database unless --reset-db is given.
+    # Dumps almost never contain DROP TABLE statements, so re-importing collides
+    # with existing tables and aborts mid-file (ERROR 1050 / missing PRIMARY KEY).
+    local table_count
+    table_count=$(db_tables_count "$db_name")
+    if (( table_count > 0 )) && (( reset_db == 0 )); then
+        log_error "Database '$db_name' is not empty ($table_count tables)."
+        log_error "Use --reset-db to drop and recreate it before importing."
+        return 1
+    fi
+
     log_info "Importing database for '$site_name' ($db_name)..."
+
+    # Stop a running site so that WordPress cannot write into the half-built
+    # wp_options (no PRIMARY KEY, no AUTO_INCREMENT yet).  WordPress transients
+    # would then land with option_id = 0, which makes the dump's trailing
+    # ALTER TABLE ... ADD PRIMARY KEY fail with ERROR 1062 Duplicate entry '0'.
+    local site_was_running=0
+    if [[ "$(site_state "$site_name" | sed -n 's/^running=//p')" == "1" ]]; then
+        site_was_running=1
+        log_info "Stopping site '$site_name' during import..."
+        matrix_site_stop "$site_name"
+    fi
+
+    if (( reset_db == 1 )); then
+        db_reset "$db_name"
+    fi
 
     # Decompress if needed
     local sql_file="$dump_file"
@@ -2509,18 +2553,29 @@ import_db() {
     $CONTAINER_RUNTIME exec -e MYSQL_PWD="${MYSQL_ROOT_PASSWORD:-root}" wp_db mysql -u root \
         -e "SET GLOBAL log_bin_trust_function_creators = 1;" 2>/dev/null || true
 
-    # Import the SQL dump
+    # Import the SQL dump, keeping MySQL's stderr so the next failure is not
+    # reported as a bare "Failed to import database".
+    mkdir -p "$PROJECT_ROOT/logs"
+    local import_log="$PROJECT_ROOT/logs/db-import-$(date +%Y%m%d-%H%M%S)-$site_name.log"
     local import_rc=0
-    $CONTAINER_RUNTIME exec -i -e MYSQL_PWD="${MYSQL_PASSWORD:-wp_password}" wp_db mysql -u "${MYSQL_USER:-wp_user}" "$db_name" < "$sql_file" || import_rc=$?
+    db_import_sql "$db_name" "$sql_file" 2> >(tee "$import_log" >&2) || import_rc=$?
 
     if [[ -n "$tmp_file" ]]; then
         rm -f "$tmp_file"
     fi
 
+    if (( site_was_running == 1 )); then
+        log_info "Restarting site '$site_name'..."
+        matrix_site_up "$site_name"
+    fi
+
+    # Tidy: on success remove the empty log file; on failure the error is kept.
+    if [[ $import_rc -eq 0 && ! -s "$import_log" ]]; then rm -f "$import_log"; fi
+
     if [[ $import_rc -eq 0 ]]; then
         log_success "Database imported successfully for '$site_name'"
     else
-        log_error "Failed to import database for '$site_name'"
+        log_error "Failed to import database for '$site_name' (see $import_log)"
         return 1
     fi
 }
@@ -2891,11 +2946,9 @@ EOF
 
     # Subdomain mode: print the hosts lines the user must add (no DNS magic).
     if [[ "$mode" == "subdomain" ]]; then
-        local lan_ip
-        lan_ip=$(get_lan_ip)
         echo "Add these lines to /etc/hosts for subdomain multisite:"
-        echo "  ${lan_ip} ${site}.test"
-        echo "  ${lan_ip} *.${site}.test"
+        echo "  127.0.0.1 ${site}.test"
+        echo "  127.0.0.1 *.${site}.test"
     fi
 
     log_success "Multisite ($mode) enabled for '$site'"
@@ -3079,7 +3132,7 @@ manage_frontend() {
             # (frontend_port_pids) finds and "already running" detection
             # works. Via npm, the pidfile held npm's PID while the socket
             # belonged to npm's node child - they never matched.
-            MATRIX_LAN_IP="$HOST_IP" PORT=8500 node app.js > "$log_file" 2>&1 &
+            env -u MATRIX_HOST MATRIX_LAN_IP="$(get_lan_ip)" PORT=8500 node app.js > "$log_file" 2>&1 &
             local pid=$!
             echo $pid > "$pid_file"
 
@@ -3658,6 +3711,9 @@ main() {
             ;;
         "url"|"urls")
             show_urls "$@"
+            ;;
+        "host")
+            cmd_host "$@"
             ;;
         "rest")
             rest_site "$@"

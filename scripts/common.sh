@@ -21,12 +21,17 @@ SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 PROJECT_ROOT="$SCRIPT_DIR/.."
 COMPOSE_FILE="$PROJECT_ROOT/docker-compose.yml"
 
-# Load environment
+# Load environment (preserve explicit MATRIX_HOST override from caller env)
+_matrix_host_override="${MATRIX_HOST:-}"
 if [[ -f "$PROJECT_ROOT/.env" ]]; then
     set -a
     source "$PROJECT_ROOT/.env"
     set +a
 fi
+if [[ -n "$_matrix_host_override" ]]; then
+    MATRIX_HOST="$_matrix_host_override"
+fi
+unset _matrix_host_override
 
 # Docker compose detection — a preset DOCKER_COMPOSE wins (tests/CI inject it;
 # without this guard sourcing common.sh on a compose-less host aborts).

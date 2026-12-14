@@ -1,0 +1,272 @@
+[
+  {
+    "id": 713,
+    "stale": 305764,
+    "fixed": 305548,
+    "diff": 216,
+    "db_diff": 216,
+    "match": true,
+    "verdict": "PROVEN"
+  },
+  {
+    "id": 748,
+    "stale": 306032,
+    "fixed": 305951,
+    "diff": 81,
+    "db_diff": 81,
+    "match": true,
+    "verdict": "PROVEN"
+  },
+  {
+    "id": 770,
+    "stale": 305010,
+    "fixed": 304927,
+    "diff": 83,
+    "db_diff": 83,
+    "match": true,
+    "verdict": "PROVEN"
+  },
+  {
+    "id": 790,
+    "stale": 304370,
+    "fixed": 304284,
+    "diff": 86,
+    "db_diff": 86,
+    "match": true,
+    "verdict": "PROVEN"
+  },
+  {
+    "id": 2638,
+    "stale": 310791,
+    "fixed": 310326,
+    "diff": 465,
+    "db_diff": 465,
+    "match": true,
+    "verdict": "PROVEN"
+  },
+  {
+    "id": 2678,
+    "stale": 308567,
+    "fixed": 308471,
+    "diff": 96,
+    "db_diff": 96,
+    "match": true,
+    "verdict": "PROVEN"
+  },
+  {
+    "id": 3078,
+    "stale": 310767,
+    "fixed": 310317,
+    "diff": 450,
+    "db_diff": 450,
+    "match": true,
+    "verdict": "PROVEN"
+  },
+  {
+    "id": 3167,
+    "stale": 308879,
+    "fixed": 308611,
+    "diff": 268,
+    "db_diff": 268,
+    "match": true,
+    "verdict": "PROVEN"
+  },
+  {
+    "id": 3769,
+    "stale": 308401,
+    "fixed": 308214,
+    "diff": 187,
+    "db_diff": 187,
+    "match": true,
+    "verdict": "PROVEN"
+  },
+  {
+    "id": 30696,
+    "stale": 304205,
+    "fixed": 304129,
+    "diff": 76,
+    "db_diff": 76,
+    "match": true,
+    "verdict": "PROVEN"
+  },
+  {
+    "id": 30723,
+    "stale": 304761,
+    "fixed": 304677,
+    "diff": 84,
+    "db_diff": 84,
+    "match": true,
+    "verdict": "PROVEN"
+  },
+  {
+    "id": 31522,
+    "stale": 305763,
+    "fixed": 305666,
+    "diff": 97,
+    "db_diff": 97,
+    "match": true,
+    "verdict": "PROVEN"
+  },
+  {
+    "id": 31542,
+    "stale": 307776,
+    "fixed": 307431,
+    "diff": 345,
+    "db_diff": 345,
+    "match": true,
+    "verdict": "PROVEN"
+  },
+  {
+    "id": 31569,
+    "stale": 305342,
+    "fixed": 305234,
+    "diff": 108,
+    "db_diff": 108,
+    "match": true,
+    "verdict": "PROVEN"
+  },
+  {
+    "id": 31758,
+    "stale": 305825,
+    "fixed": 305708,
+    "diff": 117,
+    "db_diff": 117,
+    "match": true,
+    "verdict": "PROVEN"
+  },
+  {
+    "id": 32181,
+    "stale": 304822,
+    "fixed": 304730,
+    "diff": 92,
+    "db_diff": 92,
+    "match": true,
+    "verdict": "PROVEN"
+  },
+  {
+    "id": 32307,
+    "stale": 309430,
+    "fixed": 309331,
+    "diff": 99,
+    "db_diff": 99,
+    "match": true,
+    "verdict": "PROVEN"
+  },
+  {
+    "id": 32309,
+    "stale": 306460,
+    "fixed": 306360,
+    "diff": 100,
+    "db_diff": 100,
+    "match": true,
+    "verdict": "PROVEN"
+  },
+  {
+    "id": 32342,
+    "stale": 309579,
+    "fixed": 309500,
+    "diff": 79,
+    "db_diff": 79,
+    "match": true,
+    "verdict": "PROVEN"
+  },
+  {
+    "id": 33801,
+    "stale": 308145,
+    "fixed": 308035,
+    "diff": 110,
+    "db_diff": 110,
+    "match": true,
+    "verdict": "PROVEN"
+  },
+  {
+    "id": 34004,
+    "stale": 305308,
+    "fixed": 305129,
+    "diff": 179,
+    "db_diff": 179,
+    "match": true,
+    "verdict": "PROVEN"
+  },
+  {
+    "id": 36431,
+    "stale": 309212,
+    "fixed": 308870,
+    "diff": 342,
+    "db_diff": 342,
+    "match": true,
+    "verdict": "PROVEN"
+  },
+  {
+    "id": 36531,
+    "stale": 306350,
+    "fixed": 306184,
+    "diff": 166,
+    "db_diff": 166,
+    "match": true,
+    "verdict": "PROVEN"
+  },
+  {
+    "id": 36748,
+    "stale": 315010,
+    "fixed": 314021,
+    "diff": 989,
+    "db_diff": 989,
+    "match": true,
+    "verdict": "PROVEN"
+  },
+  {
+    "id": 38049,
+    "stale": 307335,
+    "fixed": 307247,
+    "diff": 88,
+    "db_diff": 88,
+    "match": true,
+    "verdict": "PROVEN"
+  },
+  {
+    "id": 38358,
+    "stale": 306281,
+    "fixed": 306188,
+    "diff": 93,
+    "db_diff": 93,
+    "match": true,
+    "verdict": "PROVEN"
+  },
+  {
+    "id": 47895,
+    "stale": 307053,
+    "fixed": 306942,
+    "diff": 111,
+    "db_diff": 111,
+    "match": true,
+    "verdict": "PROVEN"
+  },
+  {
+    "id": 48174,
+    "stale": 145041,
+    "fixed": 144959,
+    "diff": 82,
+    "db_diff": 82,
+    "match": true,
+    "verdict": "PROVEN"
+  },
+  {
+    "id": 54960,
+    "stale": 139761,
+    "fixed": 139672,
+    "diff": 89,
+    "db_diff": 89,
+    "match": true,
+    "verdict": "PROVEN"
+  },
+  {
+    "id": 54971,
+    "stale": 139678,
+    "fixed": 139563,
+    "diff": 115,
+    "db_diff": 115,
+    "match": true,
+    "verdict": "PROVEN"
+  }
+]

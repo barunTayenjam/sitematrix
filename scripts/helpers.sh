@@ -8,9 +8,8 @@
 # shellcheck disable=SC1091
 source "$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)/site-types-lib.sh"
 
-# Detect host LAN IP for user-facing URLs so other devices on the network can
-# connect. Sourced by both `matrix` and the scripts/*.sh subprocess scripts via
-# common.sh, so HOST_IP is available everywhere.
+# Detect host LAN IP (used when MATRIX_HOST=lan, for TLS cert SANs, and
+# optional LAN-mode dashboard).
 get_lan_ip() {
     local ip=""
     if [[ "$(uname)" == "Darwin" ]]; then
@@ -21,7 +20,64 @@ get_lan_ip() {
     fi
     echo "${ip:-localhost}"
 }
-HOST_IP=$(get_lan_ip)
+
+# Validate MATRIX_HOST: accepts 'localhost', 'lan', or a strict IPv4 address
+# (including any 127.* loopback IP or private/custom IPv4; rejects 0.0.0.0).
+validate_matrix_host() {
+    local value="${1:-}"
+    case "$value" in
+        localhost|lan) return 0 ;;
+    esac
+    if [[ "$value" =~ ^([0-9]{1,3})\.([0-9]{1,3})\.([0-9]{1,3})\.([0-9]{1,3})$ ]]; then
+        local o1="${BASH_REMATCH[1]}" o2="${BASH_REMATCH[2]}" o3="${BASH_REMATCH[3]}" o4="${BASH_REMATCH[4]}"
+        local o
+        for o in "$o1" "$o2" "$o3" "$o4"; do
+            [[ "$o" =~ ^0[0-9] ]] && return 1
+            (( 10#$o <= 255 )) || return 1
+        done
+        [[ "$value" == "0.0.0.0" ]] && return 1
+        return 0
+    fi
+    return 1
+}
+
+# True when a host is loopback or an RFC1918 / link-local private IP.
+# Used by `matrix host sync` to avoid rewriting sites pointed at real domains.
+is_local_host() {
+    local host="${1:-}"
+    [[ "$host" == "localhost" ]] && return 0
+    if [[ "$host" =~ ^127\.([0-9]{1,3})\.([0-9]{1,3})\.([0-9]{1,3})$ ]]; then
+        validate_matrix_host "$host"
+        return $?
+    fi
+    if [[ "$host" =~ ^(10\.|192\.168\.|169\.254\.) ]]; then
+        validate_matrix_host "$host"
+        return $?
+    fi
+    if [[ "$host" =~ ^172\.(1[6-9]|2[0-9]|3[01])\. ]]; then
+        validate_matrix_host "$host"
+        return $?
+    fi
+    return 1
+}
+
+# Resolve a MATRIX_HOST setting ('localhost', 'lan', or IPv4) to the concrete
+# host string used in URLs. Defaults to 'localhost'.
+resolve_host() {
+    local configured="${1:-${MATRIX_HOST:-localhost}}"
+    case "$configured" in
+        ""|localhost) echo "localhost" ;;
+        lan)          get_lan_ip ;;
+        *)            echo "$configured" ;;
+    esac
+}
+
+# Effective user-facing host for site and service URLs.
+# Configured via MATRIX_HOST in .env (or env override) and managed by `./matrix host`.
+# Callers that print URLs after mutating MATRIX_HOST should re-resolve via resolve_host.
+HOST_IP=$(resolve_host "${MATRIX_HOST:-localhost}")
+# Export so scripts/*.sh subprocesses and the frontend inherit the effective host.
+export MATRIX_HOST HOST_IP
 
 # --- Container state primitives (single home; used by matrix and scripts/*.sh) ---
 
@@ -302,6 +358,38 @@ matrix_site_restart() {
     # shellcheck disable=SC2086
     $DOCKER_COMPOSE up -d $services 2>/dev/null || \
     $CONTAINER_RUNTIME restart $services 2>/dev/null || true
+}
+
+# --- Database seams (used by import_db) --------------------------------------
+
+# Count tables in <db_name> on the live DB container; 0 if unreachable/empty.
+db_tables_count() {
+    local db_name="${1:-}"
+    [[ -z "$db_name" ]] && { echo 0; return 0; }
+    local count
+    count=$($CONTAINER_RUNTIME exec -e MYSQL_PWD="${MYSQL_ROOT_PASSWORD:-root}" wp_db mysql -u root -sN \
+        -e "SELECT COUNT(*) FROM information_schema.tables WHERE table_schema='${db_name}'" 2>/dev/null || true)
+    [[ "$count" =~ ^[0-9]+$ ]] || count=0
+    echo "$count"
+}
+
+# Drop and recreate <db_name>, re-granting the WP user. Drops every table —
+# dumps rarely contain DROP TABLE, otherwise a re-import dies at ERROR 1050.
+db_reset() {
+    local db_name="${1:-}"
+    [[ -z "$db_name" ]] && return 0
+    $CONTAINER_RUNTIME exec -e MYSQL_PWD="${MYSQL_ROOT_PASSWORD:-root}" wp_db mysql -u root \
+        -e "DROP DATABASE IF EXISTS \`${db_name}\`; CREATE DATABASE \`${db_name}\`; GRANT ALL PRIVILEGES ON \`${db_name}\`.* TO '${MYSQL_USER:-wp_user}'@'%'; FLUSH PRIVILEGES;"
+}
+
+# Import <sql_file> into <db_name> on the live DB container; caller logs stderr.
+# Distinct name from export-import-lib.sh's db_import_dump (which gunzips):
+# import_db feeds an already-decompressed .sql here, so no gunzip.
+db_import_sql() {
+    local db_name="${1:-}" sql_file="${2:-}"
+    [[ -z "$db_name" || -z "$sql_file" ]] && return 2
+    $CONTAINER_RUNTIME exec -i -e MYSQL_PWD="${MYSQL_PASSWORD:-wp_password}" wp_db mysql \
+        -u "${MYSQL_USER:-wp_user}" "$db_name" < "$sql_file"
 }
 
 matrix_site_rm_containers() {

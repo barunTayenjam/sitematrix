@@ -79,6 +79,10 @@ scripts/health-check.sh  # Runtime health check for containers, DB, Redis, ports
 ./matrix info <site-name>                        # Show site details
 ./matrix info <site-name> --json                 # Show machine-readable site details
 ./matrix url <site-name>                         # Show site URLs
+./matrix host                                    # Show configured access host (--json)
+./matrix host 127.0.0.1                          # Flip all URLs to a loopback IP
+./matrix host lan --sites=su26,gz                 # Flip to LAN IP + sync those DBs
+./matrix host sync --running                     # Sync running sites' DBs to current host
 ./matrix rest <site-name>                        # Show WordPress REST API metadata
 ./matrix doctor                                  # Env/bootstrap checks (--json supported)
 ./matrix share <site> --yes                      # Public tunnel via cloudflared/ngrok/bore
@@ -299,6 +303,7 @@ docker exec wp_mysite php -v
 - Database credentials in `.env` file
 - MySQL database creation/reset requires root credentials; routine WP access uses the configured WordPress DB user
 - `MATRIX_PHPCS_MEMORY_LIMIT` caps each PHP_CodeSniffer process (default `1G`)
+- `MATRIX_HOST` sets the host used in every site/service URL and by `clone`: `localhost` (default), `127.0.0.1` or any `127.*`, `lan` (auto-detected LAN IP), or an explicit IPv4. Managed by `./matrix host`. An exported `MATRIX_HOST` overrides `.env` for one command (e.g. `MATRIX_HOST=lan ./matrix list`). Switching host only changes printed URLs and new clones; run `./matrix host sync <site…>|--running|--all` to rewrite existing WordPress databases (it skips sites whose siteurl is a real domain unless `--force`). `--dry-run` previews; `--options-only` touches only `siteurl`/`home`
 - `MATRIX_CRONTAB_FILE` overrides the crontab path used by `cron-install`/`cron-remove`
 - `MATRIX_DOCKER_START_TIMEOUT` bounds how long `./matrix start` waits for a
   launched container daemon (default `300` seconds). On macOS, `./matrix start`
@@ -513,12 +518,12 @@ For issues or questions:
 
 ### Issue tracker
 
-Not configured — issue-tracker-dependent skills (`to-issues`, `triage`, `to-prd`) are unavailable.
+GitHub — issues live in `barunTayenjam/sitematrix` (GitHub Issues, via `gh` CLI). See `docs/agents/issue-tracker.md`.
 
 ### Triage labels
 
-Not configured — no issue tracker to apply labels to.
+Default five canonical labels (`needs-triage`, `needs-info`, `ready-for-agent`, `ready-for-human`, `wontfix`). See `docs/agents/triage-labels.md`.
 
 ### Domain docs
 
-Single-context layout. `AGENTS.md` is the canonical guide; `TOOLS-USAGE.md` covers dev-tool workflows.
+Single-context layout. See `docs/agents/domain.md`.

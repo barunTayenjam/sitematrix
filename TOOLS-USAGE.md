@@ -376,7 +376,9 @@ Mailpit runs on port `8025` (web UI) and `1025` (SMTP). WordPress emails sent vi
 ./matrix export-db <site-name>
 
 # Import a database file into a site
-./matrix import-db <site-name> <backup-file.sql>
+# Refuses a non-empty target DB unless --reset-db drops and recreates it first.
+# Stops the site for the duration and keeps MySQL errors in logs/db-import-*.log
+./matrix import-db <site-name> <backup-file.sql> [--reset-db]
 ```
 
 ---
@@ -488,7 +490,7 @@ Access at `http://localhost:8500`. Provides a UI for creating, starting, stoppin
 | `./matrix watch <site>` | Watch files + clear OPcache |
 | `./matrix optimize [site]` | Apply performance tweaks |
 | `./matrix export-db <site>` | Export database |
-| `./matrix import-db <site> <file>` | Import database |
+| `./matrix import-db <site> <file> [--reset-db]` | Import database (resets target DB with `--reset-db`) |
 | `./matrix clone <src> <dst>` | Clone site |
 | `./matrix reset <site>` | Reset site (destructive) |
 | `./matrix update` | Update WordPress core |
